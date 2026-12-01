@@ -10,7 +10,8 @@
    "2026-11-25",
    "2026-11-26",
    "2026-11-27",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "fund": [
    100.0,
@@ -22,7 +23,8 @@
    99.9722,
    99.9924,
    99.9949,
-   99.992
+   99.992,
+   99.9634
   ],
   "spy": [
    100.0,
@@ -34,7 +36,8 @@
    95.6893,
    98.0787,
    98.8067,
-   100.1054
+   100.1054,
+   101.1372
   ]
  },
  "decisions": [
@@ -215,27 +218,27 @@
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-11-30T17:03:51+00:00",
+ "generated_at": "2026-12-01T21:16:12+00:00",
  "last_run": {
   "dry_run": false,
   "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. Nye indberetninger afventer: markedet er åbent: market-on-open kan ikke sendes.",
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. Nye indberetninger afventer: for tidligt til market-on-open: Alpaca modtager opg-ordrer fra kl. 19:00 til 09:28 ET (kl. 16:16 ET nu).",
   "new_signals": 0,
   "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-11-30T17:03:51+00:00"
+  "time_utc": "2026-12-01T21:16:12+00:00"
  },
- "latest_equity": 99991.96,
+ "latest_equity": 99963.44,
  "positions": [
   {
-   "current_price": 489.72,
+   "current_price": 475.46,
    "entered": "2026-11-20",
    "entry_price": 493.74,
    "filed": "2026-11-18",
    "member": "Michael Rulli",
    "owner": "self",
    "planned_exit": "2027-05-20",
-   "return_pct": -0.81,
+   "return_pct": -3.7,
    "simulated": true,
    "ticker": "MSFT"
   }
@@ -257,8 +260,8 @@
   "name": "v1_hold6m_amount_x10"
  },
  "total_return": {
-  "excess_pct_points": -0.11,
-  "fund_pct": -0.01,
-  "spy_pct": 0.11
+  "excess_pct_points": -1.17,
+  "fund_pct": -0.04,
+  "spy_pct": 1.14
  }
 }
