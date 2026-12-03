@@ -7,12 +7,12 @@
  },
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. Nye indberetninger afventer: for tidligt til market-on-open: Alpaca modtager opg-ordrer fra kl. 19:00 til 09:28 ET (kl. 18:59 ET nu).",
-  "new_signals": 0,
-  "orders_sent": 0,
+  "filings_checked": 3,
+  "message": "Kørslen er gennemført. 3 nye indberetninger, 2 nye købssignaler, 1 ordrer sendt.",
+  "new_signals": 2,
+  "orders_sent": 1,
   "status": "ok",
-  "time_utc": "2026-12-01T23:59:06+00:00"
+  "time_utc": "2026-12-03T02:28:46+00:00"
  },
  "lots": {
   "cf-20036855-1de811b991": {
@@ -41,8 +41,40 @@
    "txn_date": "2026-11-04"
   }
  },
- "pending_orders": {},
+ "pending_orders": {
+  "cf-20037919-6eaa4892da": {
+   "client_order_id": "cf-20037919-6eaa4892da",
+   "est_cost": 1015.4610000000001,
+   "lot_id": "cf-20037919-6eaa4892da",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "93b391ed-0563-4851-869a-32c6443728a4",
+   "qty": "5",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20037919",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-11-29",
+    "member": "David J. Taylor",
+    "member_canon": "David J. Taylor",
+    "owner": "self",
+    "raw_ticker": "LRCX",
+    "symbol": "LRCX",
+    "txn_date": "2026-11-24"
+   },
+   "session": "2026-12-03",
+   "side": "buy",
+   "submitted_at": "2026-12-03T02:28:46+00:00",
+   "symbol": "LRCX",
+   "tif": "opg"
+  }
+ },
  "seen_doc_ids": {
+  "20035340": {
+   "filing_date": "2026-12-01",
+   "seen_at": "2026-12-03T02:28:46+00:00",
+   "status": "parsed"
+  },
   "20035776": {
    "filing_date": "2026-11-23",
    "seen_at": "2026-11-25T13:02:26+00:00",
@@ -68,6 +100,11 @@
    "seen_at": "2026-11-19T21:25:24+00:00",
    "status": "parsed"
   },
+  "20036857": {
+   "filing_date": "2026-11-27",
+   "seen_at": "2026-12-03T02:28:46+00:00",
+   "status": "parsed"
+  },
   "20036864": {
    "filing_date": "2026-11-18",
    "seen_at": "2026-11-19T21:25:24+00:00",
@@ -91,6 +128,11 @@
   "20036908": {
    "filing_date": "2026-11-24",
    "seen_at": "2026-11-26T12:43:22+00:00",
+   "status": "parsed"
+  },
+  "20037919": {
+   "filing_date": "2026-11-29",
+   "seen_at": "2026-12-03T02:28:46+00:00",
    "status": "parsed"
   }
  },

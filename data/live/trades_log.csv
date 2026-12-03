@@ -213,3 +213,75 @@ ts_utc,kind,doc_id,member,owner,ticker,symbol,filing_date,txn_date,trade_type,am
 2026-11-26T12:43:22+00:00,signal,20036908,Robert For Onder,self,,,2026-11-24,2026-10-29,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
 2026-11-26T12:43:22+00:00,signal,20036908,Robert For Onder,self,VZ,,2026-11-24,2026-10-29,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
 2026-11-26T12:43:22+00:00,signal,20036908,Robert For Onder,self,DIS,,2026-11-24,2026-10-29,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20036857,Suzan K. DelBene,joint,,,2026-11-27,2026-11-04,buy,15001,50000,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20037919,David J. Taylor,self,HD,,2026-11-29,2026-11-24,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20037919,David J. Taylor,self,PG,,2026-11-29,2026-11-24,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,ACN,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,GOOGL,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,AMZN,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,AMH,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,ARMK,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,APHKX,,2026-12-01,2026-11-06,buy,50001,100000,ignored,kode OT,,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,AZO,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,BJ,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,CACI,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,CDW,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,CSGP,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,FISV,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,ICE,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,INTU,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,ISRG,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,J,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,JPM,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,spouse,KKR,,2026-12-01,2025-01-21,partial_sale,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,spouse,KKR,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,KLAC,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,LIN,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,LOW,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,MA,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,MCK,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,MCK,,2026-12-01,2025-04-04,partial_sale,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,MRK,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,MSFT,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,MCO,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,NOC,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,PANW,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,PEP,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,PNC,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,PG,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,QCOM,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,NOW,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,TMO,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,TJX,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,TDG,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,URI,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,UNH,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2025-11-14,buy,1001,15000,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,VEEV,,2026-12-01,2025-04-04,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,VRTX,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,1001,15000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,,,2026-12-01,2026-11-06,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20037919,David J. Taylor,self,LRCX,LRCX,2026-11-29,2026-11-24,buy,1001,15000,taken,"køb (submitted, whole): mål 1000 USD, kurs steget +1.7 % (grænse 10 %), kilde dagskurs",195.85,2026-11-24,199.11,1.66,,,,,,,,,,,1,0
+2026-12-03T02:28:46+00:00,order,20037919,David J. Taylor,,LRCX,LRCX,,,,,,,submitted,,,,,buy,opg,,5,cf-20037919-6eaa4892da,93b391ed-0563-4851-869a-32c6443728a4,accepted,,,,0,0
+2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,TMO,TMO,2026-12-01,2025-04-04,buy,1001,15000,skipped,sprunget over: kursen er steget 61.3 % siden handelsdagen (grænse 10 %),435.53,2025-04-04,702.5,61.3,,,,,,,,,,,1,0
