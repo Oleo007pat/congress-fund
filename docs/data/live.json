@@ -224,15 +224,15 @@
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-04T04:25:50+00:00",
+ "generated_at": "2026-12-04T06:02:37+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 1,
-  "message": "Kørslen er gennemført. 1 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. ordre cf-20037919-6eaa4892da expired: ingen handel",
+  "filings_checked": 0,
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
   "new_signals": 0,
   "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-04T04:25:50+00:00"
+  "time_utc": "2026-12-04T06:02:37+00:00"
  },
  "latest_equity": 99946.74,
  "positions": [
