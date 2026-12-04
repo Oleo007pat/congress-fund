@@ -285,3 +285,5 @@ ts_utc,kind,doc_id,member,owner,ticker,symbol,filing_date,txn_date,trade_type,am
 2026-12-03T02:28:46+00:00,signal,20037919,David J. Taylor,self,LRCX,LRCX,2026-11-29,2026-11-24,buy,1001,15000,taken,"køb (submitted, whole): mål 1000 USD, kurs steget +1.7 % (grænse 10 %), kilde dagskurs",195.85,2026-11-24,199.11,1.66,,,,,,,,,,,1,0
 2026-12-03T02:28:46+00:00,order,20037919,David J. Taylor,,LRCX,LRCX,,,,,,,submitted,,,,,buy,opg,,5,cf-20037919-6eaa4892da,93b391ed-0563-4851-869a-32c6443728a4,accepted,,,,0,0
 2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,TMO,TMO,2026-12-01,2025-04-04,buy,1001,15000,skipped,sprunget over: kursen er steget 61.3 % siden handelsdagen (grænse 10 %),435.53,2025-04-04,702.5,61.3,,,,,,,,,,,1,0
+2026-12-04T04:25:50+00:00,fill,20037919,David J. Taylor,,,LRCX,,,,,,,ordre expired,,,,,buy,,,,cf-20037919-6eaa4892da,93b391ed-0563-4851-869a-32c6443728a4,expired,0,,,0,0
+2026-12-04T04:25:50+00:00,signal,20035601,Debbie Dingell,self,KO,,2026-12-02,2026-11-23,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0

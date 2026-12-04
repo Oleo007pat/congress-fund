@@ -7,12 +7,12 @@
  },
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
+  "filings_checked": 1,
+  "message": "Kørslen er gennemført. 1 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. ordre cf-20037919-6eaa4892da expired: ingen handel",
   "new_signals": 0,
   "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-03T05:11:17+00:00"
+  "time_utc": "2026-12-04T04:25:50+00:00"
  },
  "lots": {
   "cf-20036855-1de811b991": {
@@ -41,38 +41,16 @@
    "txn_date": "2026-11-04"
   }
  },
- "pending_orders": {
-  "cf-20037919-6eaa4892da": {
-   "client_order_id": "cf-20037919-6eaa4892da",
-   "est_cost": 1015.4610000000001,
-   "lot_id": "cf-20037919-6eaa4892da",
-   "mode": "whole",
-   "notional": null,
-   "order_id": "93b391ed-0563-4851-869a-32c6443728a4",
-   "qty": "5",
-   "seed": {
-    "amount_mid": 8000.5,
-    "doc_id": "20037919",
-    "exit_rule": "hold_6m",
-    "filing_date": "2026-11-29",
-    "member": "David J. Taylor",
-    "member_canon": "David J. Taylor",
-    "owner": "self",
-    "raw_ticker": "LRCX",
-    "symbol": "LRCX",
-    "txn_date": "2026-11-24"
-   },
-   "session": "2026-12-03",
-   "side": "buy",
-   "submitted_at": "2026-12-03T02:28:46+00:00",
-   "symbol": "LRCX",
-   "tif": "opg"
-  }
- },
+ "pending_orders": {},
  "seen_doc_ids": {
   "20035340": {
    "filing_date": "2026-12-01",
    "seen_at": "2026-12-03T02:28:46+00:00",
+   "status": "parsed"
+  },
+  "20035601": {
+   "filing_date": "2026-12-02",
+   "seen_at": "2026-12-04T04:25:50+00:00",
    "status": "parsed"
   },
   "20035776": {
