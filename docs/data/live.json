@@ -30,7 +30,7 @@
    99.9634,
    99.9656,
    99.9467,
-   99.9125
+   99.917
   ],
   "spy": [
    100.0,
@@ -46,7 +46,7 @@
    101.1372,
    101.1112,
    101.155,
-   99.636
+   98.7533
   ]
  },
  "decisions": [
@@ -227,27 +227,27 @@
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-07T13:38:21+00:00",
+ "generated_at": "2026-12-07T17:11:56+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 5,
-  "message": "Kørslen er gennemført. 5 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
+  "filings_checked": 0,
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. Nye indberetninger afventer: markedet er åbent: market-on-open kan ikke sendes.",
   "new_signals": 0,
   "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-07T13:38:21+00:00"
+  "time_utc": "2026-12-07T17:11:56+00:00"
  },
- "latest_equity": 99912.52,
+ "latest_equity": 99917.04,
  "positions": [
   {
-   "current_price": 450.0,
+   "current_price": 452.26,
    "entered": "2026-11-20",
    "entry_price": 493.74,
    "filed": "2026-11-18",
    "member": "Michael Rulli",
    "owner": "self",
    "planned_exit": "2027-05-20",
-   "return_pct": -8.86,
+   "return_pct": -8.4,
    "simulated": true,
    "ticker": "MSFT"
   }
@@ -269,8 +269,8 @@
   "name": "v1_hold6m_amount_x10"
  },
  "total_return": {
-  "excess_pct_points": 0.28,
-  "fund_pct": -0.09,
-  "spy_pct": -0.36
+  "excess_pct_points": 1.16,
+  "fund_pct": -0.08,
+  "spy_pct": -1.25
  }
 }
