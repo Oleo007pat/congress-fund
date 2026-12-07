@@ -287,3 +287,24 @@ ts_utc,kind,doc_id,member,owner,ticker,symbol,filing_date,txn_date,trade_type,am
 2026-12-03T02:28:46+00:00,signal,20035340,William R. Keating,self,TMO,TMO,2026-12-01,2025-04-04,buy,1001,15000,skipped,sprunget over: kursen er steget 61.3 % siden handelsdagen (grænse 10 %),435.53,2025-04-04,702.5,61.3,,,,,,,,,,,1,0
 2026-12-04T04:25:50+00:00,fill,20037919,David J. Taylor,,,LRCX,,,,,,,ordre expired,,,,,buy,,,,cf-20037919-6eaa4892da,93b391ed-0563-4851-869a-32c6443728a4,expired,0,,,0,0
 2026-12-04T04:25:50+00:00,signal,20035601,Debbie Dingell,self,KO,,2026-12-02,2026-11-23,sell,15001,50000,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20036879,Sheri Biggs,spouse,,,2026-12-03,2026-10-28,buy,1001,15000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20036879,Sheri Biggs,self,,,2026-12-03,2026-10-26,buy,1000000,,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20036879,Sheri Biggs,spouse,,,2026-12-03,2026-10-23,sell,500001,1000000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20036879,Sheri Biggs,self,,,2026-12-03,2026-10-21,sell,100001,250000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20036879,Sheri Biggs,self,,,2026-12-03,2026-10-23,sell,1000000,,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20036879,Sheri Biggs,self,,,2026-12-03,2026-10-26,buy,1000000,,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20036879,Sheri Biggs,spouse,,,2026-12-03,2026-10-29,buy,1001,15000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20036879,Sheri Biggs,self,,,2026-12-03,2026-10-22,buy,1001,15000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20037952,Harriet Hageman,spouse,CSCO,,2026-12-03,2026-11-24,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20037952,Harriet Hageman,spouse,CVS,,2026-12-03,2026-11-09,sell,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20037952,Harriet Hageman,spouse,CVS,,2026-12-03,2026-11-09,sell,15001,50000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20037952,Harriet Hageman,spouse,LLY,,2026-12-03,2026-11-17,buy,1001,15000.0,ignored,ikke medlemmets eget valg (third party managed),,,,,,,,,,,,,,,1,0
+2026-12-07T13:38:21+00:00,signal,20037952,Harriet Hageman,spouse,LYB,,2026-12-03,2026-11-24,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20037952,Harriet Hageman,spouse,MRVL,,2026-12-03,2026-11-17,sell,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20037952,Harriet Hageman,spouse,PEP,,2026-12-03,2026-11-09,buy,15001,50000.0,ignored,ikke medlemmets eget valg (third party managed),,,,,,,,,,,,,,,1,0
+2026-12-07T13:38:21+00:00,signal,20037952,Harriet Hageman,spouse,PEP,,2026-12-03,2026-11-09,buy,1001,15000.0,ignored,ikke medlemmets eget valg (third party managed),,,,,,,,,,,,,,,1,0
+2026-12-07T13:38:21+00:00,signal,20037952,Harriet Hageman,spouse,TGT,,2026-12-03,2026-11-24,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20037952,Harriet Hageman,spouse,UNP,,2026-12-03,2026-11-24,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20037954,Max Miller,self,,,2026-12-03,2026-11-05,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20037956,Thomas Suozzi,self,,,2026-12-03,2026-11-19,buy,15001,50000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-07T13:38:21+00:00,signal,20037958,Sam T. Liccardo,self,,,2026-12-03,2026-11-30,buy,15001,50000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0

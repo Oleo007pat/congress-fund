@@ -13,7 +13,8 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-07"
   ],
   "fund": [
    100.0,
@@ -28,7 +29,8 @@
    99.992,
    99.9634,
    99.9656,
-   99.9467
+   99.9467,
+   99.9125
   ],
   "spy": [
    100.0,
@@ -43,10 +45,32 @@
    100.1054,
    101.1372,
    101.1112,
-   101.155
+   101.155,
+   99.636
   ]
  },
  "decisions": [
+  {
+   "decision": "ignored",
+   "filed": "2026-12-03",
+   "member": "Harriet Hageman",
+   "reason": "ikke medlemmets eget valg (third party managed)",
+   "ticker": "PEP"
+  },
+  {
+   "decision": "ignored",
+   "filed": "2026-12-03",
+   "member": "Harriet Hageman",
+   "reason": "ikke medlemmets eget valg (third party managed)",
+   "ticker": "PEP"
+  },
+  {
+   "decision": "ignored",
+   "filed": "2026-12-03",
+   "member": "Harriet Hageman",
+   "reason": "ikke medlemmets eget valg (third party managed)",
+   "ticker": "LLY"
+  },
   {
    "decision": "skipped",
    "filed": "2026-12-01",
@@ -200,51 +224,30 @@
    "member": "Harriet Hageman",
    "reason": "ikke medlemmets eget valg (third party managed)",
    "ticker": "PLD"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "PLD"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "PLD"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "PLD"
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-04T06:02:37+00:00",
+ "generated_at": "2026-12-07T13:38:21+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
+  "filings_checked": 5,
+  "message": "Kørslen er gennemført. 5 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
   "new_signals": 0,
   "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-04T06:02:37+00:00"
+  "time_utc": "2026-12-07T13:38:21+00:00"
  },
- "latest_equity": 99946.74,
+ "latest_equity": 99912.52,
  "positions": [
   {
-   "current_price": 467.11,
+   "current_price": 450.0,
    "entered": "2026-11-20",
    "entry_price": 493.74,
    "filed": "2026-11-18",
    "member": "Michael Rulli",
    "owner": "self",
    "planned_exit": "2027-05-20",
-   "return_pct": -5.39,
+   "return_pct": -8.86,
    "simulated": true,
    "ticker": "MSFT"
   }
@@ -266,8 +269,8 @@
   "name": "v1_hold6m_amount_x10"
  },
  "total_return": {
-  "excess_pct_points": -1.21,
-  "fund_pct": -0.05,
-  "spy_pct": 1.16
+  "excess_pct_points": 0.28,
+  "fund_pct": -0.09,
+  "spy_pct": -0.36
  }
 }
