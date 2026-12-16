@@ -20,7 +20,8 @@
    "2026-12-10",
    "2026-12-11",
    "2026-12-14",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16"
   ],
   "fund": [
    100.0,
@@ -42,6 +43,7 @@
    99.8963,
    99.8923,
    99.8689,
+   99.8571,
    99.8571
   ],
   "spy": [
@@ -64,196 +66,197 @@
    96.2996,
    96.5172,
    95.4416,
+   94.2291,
    94.2291
   ]
  },
  "decisions": [
   {
-   "decision": "ignored",
-   "filed": "2026-12-03",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "PEP"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-03",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "PEP"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-03",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "LLY"
+   "decision": "skipped",
+   "filed": "2026-12-14",
+   "member": "Jonathan Jackson",
+   "reason": "sprunget over: kursen er steget 21.5 % siden handelsdagen (grænse 10 %)",
+   "ticker": "PANW"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-01",
-   "member": "William R. Keating",
-   "reason": "sprunget over: kursen er steget 61.3 % siden handelsdagen (grænse 10 %)",
-   "ticker": "TMO"
+   "filed": "2026-12-14",
+   "member": "Jonathan Jackson",
+   "reason": "sprunget over: kursen er steget 42.1 % siden handelsdagen (grænse 10 %)",
+   "ticker": "PANW"
   },
   {
    "decision": "taken",
-   "filed": "2026-11-29",
+   "filed": "2026-12-14",
+   "member": "Jonathan Jackson",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -6.0 % (grænse 10 %), kilde dagskurs",
+   "ticker": "ELF"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-10",
    "member": "David J. Taylor",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +1.7 % (grænse 10 %), kilde dagskurs",
-   "ticker": "LRCX"
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -7.1 % (grænse 10 %), kilde dagskurs",
+   "ticker": "JPM"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-10",
+   "member": "David J. Taylor",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -7.1 % (grænse 10 %), kilde dagskurs",
+   "ticker": "JPM"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "WM"
+   "filed": "2026-12-08",
+   "member": "John J Mr McGuire",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "MSFT"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "WM"
+   "filed": "2026-12-08",
+   "member": "John J Mr McGuire",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "MU"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "WM"
+   "filed": "2026-12-08",
+   "member": "John J Mr McGuire",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "AVGO"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "WM"
+   "filed": "2026-12-08",
+   "member": "John J Mr McGuire",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "AMZN"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "VZ"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "GWW"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "UPS"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "PFE"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "UPS"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "PFE"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "UNP"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "NVDA"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "TXN"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "NVDA"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "TSLA"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "NVDA"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "TGT"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "MSFT"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "TSM"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "META"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "TSM"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "META"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "SO"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "MRVL"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "SNOW"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "GEHC"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "SHOP"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "GEHC"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "NOW"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "BEP"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "R"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "AAPL"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "PSA"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "AAPL"
   },
   {
    "decision": "ignored",
-   "filed": "2026-11-23",
-   "member": "Harriet Hageman",
-   "reason": "ikke medlemmets eget valg (third party managed)",
-   "ticker": "PLD"
+   "filed": "2026-12-08",
+   "member": "Maria Elvira Salazar",
+   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
+   "ticker": "AMZN"
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-15T23:16:52+00:00",
+ "generated_at": "2026-12-16T01:19:58+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. Nye indberetninger afventer: for tidligt til market-on-open: Alpaca modtager opg-ordrer fra kl. 19:00 til 09:28 ET (kl. 18:16 ET nu).",
-  "new_signals": 0,
-  "orders_sent": 0,
+  "filings_checked": 24,
+  "message": "Kørslen er gennemført. 24 nye indberetninger, 29 nye købssignaler, 3 ordrer sendt. 10 indberetninger var ikke læsbare (scannet) og blev sprunget over.",
+  "new_signals": 29,
+  "orders_sent": 3,
   "status": "ok",
-  "time_utc": "2026-12-15T23:16:52+00:00"
+  "time_utc": "2026-12-16T01:19:58+00:00"
  },
  "latest_equity": 99857.08,
  "positions": [

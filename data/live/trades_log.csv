@@ -308,3 +308,68 @@ ts_utc,kind,doc_id,member,owner,ticker,symbol,filing_date,txn_date,trade_type,am
 2026-12-07T13:38:21+00:00,signal,20037954,Max Miller,self,,,2026-12-03,2026-11-05,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
 2026-12-07T13:38:21+00:00,signal,20037956,Thomas Suozzi,self,,,2026-12-03,2026-11-19,buy,15001,50000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
 2026-12-07T13:38:21+00:00,signal,20037958,Sam T. Liccardo,self,,,2026-12-03,2026-11-30,buy,15001,50000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,info,9116427,Diana Harshbarger,,,,2026-11-23,,,,,ignored,ikke læsbar: scannet papirindberetning,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,info,9116428,Diana Harshbarger,,,,2026-11-23,,,,,ignored,ikke læsbar: scannet papirindberetning,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,info,9116429,Diana Harshbarger,,,,2026-11-23,,,,,ignored,ikke læsbar: scannet papirindberetning,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,info,9116430,Diana Harshbarger,,,,2026-11-23,,,,,ignored,ikke læsbar: scannet papirindberetning,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,info,9116426,Sam T. Liccardo,,,,2026-11-30,,,,,ignored,ikke læsbar: scannet papirindberetning,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,info,9116421,Harold Dallas Rogers,,,,2026-12-03,,,,,ignored,ikke læsbar: scannet papirindberetning,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,info,9116422,Harold Dallas Rogers,,,,2026-12-03,,,,,ignored,ikke læsbar: scannet papirindberetning,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,info,9116423,Harold Dallas Rogers,,,,2026-12-03,,,,,ignored,ikke læsbar: scannet papirindberetning,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,info,9116425,Tony Wied,,,,2026-12-04,,,,,ignored,ikke læsbar: scannet papirindberetning,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,info,9116437,Rohit Khanna,,,,2026-12-10,,,,,ignored,ikke læsbar: scannet papirindberetning,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20035057,Greg Steube,spouse,PNFP,,2026-12-04,2026-10-29,sell,15001,50000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037960,Lloyd Doggett,self,PG,,2026-12-04,2026-11-16,buy,1001,15000.0,ignored,ikke medlemmets eget valg (dividend reinvestment),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037961,Mike Kelly,spouse,,,2026-12-04,2026-11-18,buy,50001,100000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037961,Mike Kelly,spouse,MCD,,2026-12-04,2026-11-12,sell,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037942,Daniel Goldman,self,TBLA,,2026-12-07,2026-11-16,sell,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037987,Carol Devine Miller,spouse,CVX,,2026-12-07,2026-11-02,partial_sale,15001,50000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037987,Carol Devine Miller,spouse,EOG,,2026-12-07,2026-11-02,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,GLW,,2026-12-08,2026-11-30,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037974,John J Mr McGuire,spouse,NVDA,,2026-12-08,2026-11-12,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037975,Steve Cohen,self,,,2026-12-08,2026-11-25,buy,250001,500000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20036867,Jake Auchincloss,spouse,STT,,2026-12-10,2026-11-17,partial_sale,50001,100000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20038015,David J. Taylor,self,T,,2026-12-10,2026-12-09,sell,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20038015,David J. Taylor,self,T,,2026-12-10,2026-12-09,sell,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037991,Nancy Pelosi,spouse,,,2026-12-11,2026-11-16,buy,1000001,5000000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037936,Jonathan Jackson,spouse,C,,2026-12-14,2026-11-30,sell,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037936,Jonathan Jackson,joint,DDOG,,2026-12-14,2026-11-17,sell,15001,50000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037936,Jonathan Jackson,joint,GH,,2026-12-14,2026-11-17,sell,15001,50000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037936,Jonathan Jackson,joint,NVDA,,2026-12-14,2026-11-02,partial_sale,15001,50000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037936,Jonathan Jackson,spouse,WMB,,2026-12-14,2026-11-30,sell,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037982,Suzan K. DelBene,joint,,,2026-12-14,2026-11-20,buy,15001,50000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037982,Suzan K. DelBene,joint,,,2026-12-14,2026-11-16,buy,250001,500000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037982,Suzan K. DelBene,joint,,,2026-12-14,2026-11-16,sell,250001,500000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20038041,Rudy C. Yakym,self,,,2026-12-14,2026-12-14,buy,15001,50000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037987,Carol Devine Miller,spouse,SPGI,,2026-12-07,2026-11-02,buy,15001,50000.0,ignored,for sent: indgang ville ligge 9 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,MMM,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,MMM,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,AMZN,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,AMZN,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,AAPL,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,AAPL,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,BEP,,2026-12-08,2026-11-30,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,GEHC,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,GEHC,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,MRVL,,2026-12-08,2026-11-11,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,META,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,META,,2026-12-08,2026-11-30,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,MSFT,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,NVDA,,2026-12-08,2026-11-10,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,NVDA,,2026-12-08,2026-11-10,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,NVDA,,2026-12-08,2026-11-30,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,PFE,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,PFE,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037940,Maria Elvira Salazar,self,GWW,,2026-12-08,2026-11-05,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037974,John J Mr McGuire,spouse,AMZN,,2026-12-08,2026-11-20,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037974,John J Mr McGuire,spouse,AVGO,,2026-12-08,2026-11-12,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037974,John J Mr McGuire,spouse,MU,,2026-12-08,2026-11-12,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037974,John J Mr McGuire,spouse,MSFT,,2026-12-08,2026-11-20,buy,1001,15000.0,ignored,for sent: indgang ville ligge 8 dage efter indberetningen (maks 7),,,,,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20038015,David J. Taylor,self,JPM,JPM,2026-12-10,2026-12-09,buy,1001,15000.0,taken,"køb (submitted, whole): mål 999 USD, kurs steget -7.1 % (grænse 10 %), kilde dagskurs",312.69,2026-12-09,290.41,-7.13,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,order,20038015,David J. Taylor,,JPM,JPM,,,,,,,submitted,,,,,buy,opg,,3,cf-20038015-cf30566f60,8d444657-bff8-4cda-a206-8e1645a5437c,accepted,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20038015,David J. Taylor,self,JPM,JPM,2026-12-10,2026-12-09,buy,1001,15000.0,taken,"køb (submitted, whole): mål 999 USD, kurs steget -7.1 % (grænse 10 %), kilde dagskurs",312.69,2026-12-09,290.41,-7.13,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,order,20038015,David J. Taylor,,JPM,JPM,,,,,,,submitted,,,,,buy,opg,,3,cf-20038015-dd41f33d2d,53a8f2fa-3e16-4568-91ab-549e75e81eb3,accepted,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037936,Jonathan Jackson,spouse,ELF,ELF,2026-12-14,2026-11-30,buy,1001,15000.0,taken,"køb (submitted, whole): mål 999 USD, kurs steget -6.0 % (grænse 10 %), kilde dagskurs",115.72,2026-11-30,108.75,-6.02,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,order,20037936,Jonathan Jackson,,ELF,ELF,,,,,,,submitted,,,,,buy,opg,,9,cf-20037936-c225c3feed,9de098e3-d18e-4a2b-91e3-d324d424719a,accepted,,,,0,0
+2026-12-16T01:19:58+00:00,signal,20037936,Jonathan Jackson,joint,PANW,PANW,2026-12-14,2026-11-17,buy,50001,100000.0,skipped,sprunget over: kursen er steget 42.1 % siden handelsdagen (grænse 10 %),309.29,2026-11-17,439.64,42.14,,,,,,,,,,,1,0
+2026-12-16T01:19:58+00:00,signal,20037936,Jonathan Jackson,spouse,PANW,PANW,2026-12-14,2026-11-19,buy,15001,50000.0,skipped,sprunget over: kursen er steget 21.5 % siden handelsdagen (grænse 10 %),361.73,2026-11-19,439.64,21.54,,,,,,,,,,,1,0

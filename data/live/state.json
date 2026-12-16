@@ -7,12 +7,12 @@
  },
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. Nye indberetninger afventer: for tidligt til market-on-open: Alpaca modtager opg-ordrer fra kl. 19:00 til 09:28 ET (kl. 18:16 ET nu).",
-  "new_signals": 0,
-  "orders_sent": 0,
+  "filings_checked": 24,
+  "message": "Kørslen er gennemført. 24 nye indberetninger, 29 nye købssignaler, 3 ordrer sendt. 10 indberetninger var ikke læsbare (scannet) og blev sprunget over.",
+  "new_signals": 29,
+  "orders_sent": 3,
   "status": "ok",
-  "time_utc": "2026-12-15T23:16:52+00:00"
+  "time_utc": "2026-12-16T01:19:58+00:00"
  },
  "lots": {
   "cf-20036855-1de811b991": {
@@ -41,8 +41,92 @@
    "txn_date": "2026-11-04"
   }
  },
- "pending_orders": {},
+ "pending_orders": {
+  "cf-20037936-c225c3feed": {
+   "client_order_id": "cf-20037936-c225c3feed",
+   "est_cost": 998.325,
+   "lot_id": "cf-20037936-c225c3feed",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "9de098e3-d18e-4a2b-91e3-d324d424719a",
+   "qty": "9",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20037936",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-14",
+    "member": "Jonathan Jackson",
+    "member_canon": "Jonathan Jackson",
+    "owner": "spouse",
+    "raw_ticker": "ELF",
+    "symbol": "ELF",
+    "txn_date": "2026-11-30"
+   },
+   "session": "2026-12-16",
+   "side": "buy",
+   "submitted_at": "2026-12-16T01:19:58+00:00",
+   "symbol": "ELF",
+   "tif": "opg"
+  },
+  "cf-20038015-cf30566f60": {
+   "client_order_id": "cf-20038015-cf30566f60",
+   "est_cost": 888.6546000000001,
+   "lot_id": "cf-20038015-cf30566f60",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "8d444657-bff8-4cda-a206-8e1645a5437c",
+   "qty": "3",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038015",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-10",
+    "member": "David J. Taylor",
+    "member_canon": "David J. Taylor",
+    "owner": "self",
+    "raw_ticker": "JPM",
+    "symbol": "JPM",
+    "txn_date": "2026-12-09"
+   },
+   "session": "2026-12-16",
+   "side": "buy",
+   "submitted_at": "2026-12-16T01:19:58+00:00",
+   "symbol": "JPM",
+   "tif": "opg"
+  },
+  "cf-20038015-dd41f33d2d": {
+   "client_order_id": "cf-20038015-dd41f33d2d",
+   "est_cost": 888.6546000000001,
+   "lot_id": "cf-20038015-dd41f33d2d",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "53a8f2fa-3e16-4568-91ab-549e75e81eb3",
+   "qty": "3",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038015",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-10",
+    "member": "David J. Taylor",
+    "member_canon": "David J. Taylor",
+    "owner": "self",
+    "raw_ticker": "JPM",
+    "symbol": "JPM",
+    "txn_date": "2026-12-09"
+   },
+   "session": "2026-12-16",
+   "side": "buy",
+   "submitted_at": "2026-12-16T01:19:58+00:00",
+   "symbol": "JPM",
+   "tif": "opg"
+  }
+ },
  "seen_doc_ids": {
+  "20035057": {
+   "filing_date": "2026-12-04",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
   "20035340": {
    "filing_date": "2026-12-01",
    "seen_at": "2026-12-03T02:28:46+00:00",
@@ -88,6 +172,11 @@
    "seen_at": "2026-11-19T21:25:24+00:00",
    "status": "parsed"
   },
+  "20036867": {
+   "filing_date": "2026-12-10",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
   "20036875": {
    "filing_date": "2026-11-24",
    "seen_at": "2026-11-26T12:43:22+00:00",
@@ -118,6 +207,21 @@
    "seen_at": "2026-12-03T02:28:46+00:00",
    "status": "parsed"
   },
+  "20037936": {
+   "filing_date": "2026-12-14",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "20037940": {
+   "filing_date": "2026-12-08",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "20037942": {
+   "filing_date": "2026-12-07",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
   "20037952": {
    "filing_date": "2026-12-03",
    "seen_at": "2026-12-07T13:38:21+00:00",
@@ -137,6 +241,101 @@
    "filing_date": "2026-12-03",
    "seen_at": "2026-12-07T13:38:21+00:00",
    "status": "parsed"
+  },
+  "20037960": {
+   "filing_date": "2026-12-04",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "20037961": {
+   "filing_date": "2026-12-04",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "20037974": {
+   "filing_date": "2026-12-08",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "20037975": {
+   "filing_date": "2026-12-08",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "20037982": {
+   "filing_date": "2026-12-14",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "20037987": {
+   "filing_date": "2026-12-07",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "20037991": {
+   "filing_date": "2026-12-11",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "20038015": {
+   "filing_date": "2026-12-10",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "20038041": {
+   "filing_date": "2026-12-14",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "9116421": {
+   "filing_date": "2026-12-03",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "scanned_paper"
+  },
+  "9116422": {
+   "filing_date": "2026-12-03",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "scanned_paper"
+  },
+  "9116423": {
+   "filing_date": "2026-12-03",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "scanned_paper"
+  },
+  "9116425": {
+   "filing_date": "2026-12-04",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "scanned_paper"
+  },
+  "9116426": {
+   "filing_date": "2026-11-30",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "scanned_paper"
+  },
+  "9116427": {
+   "filing_date": "2026-11-23",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "scanned_paper"
+  },
+  "9116428": {
+   "filing_date": "2026-11-23",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "scanned_paper"
+  },
+  "9116429": {
+   "filing_date": "2026-11-23",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "scanned_paper"
+  },
+  "9116430": {
+   "filing_date": "2026-11-23",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "scanned_paper"
+  },
+  "9116437": {
+   "filing_date": "2026-12-10",
+   "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "scanned_paper"
   }
  },
  "sim_pending": {},
