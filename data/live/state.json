@@ -7,12 +7,12 @@
  },
  "last_run": {
   "dry_run": false,
-  "filings_checked": 24,
-  "message": "Kørslen er gennemført. 24 nye indberetninger, 29 nye købssignaler, 3 ordrer sendt. 10 indberetninger var ikke læsbare (scannet) og blev sprunget over.",
-  "new_signals": 29,
-  "orders_sent": 3,
+  "filings_checked": 0,
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. Nye indberetninger afventer: for sent til market-on-open (lukket for opg-ordrer lige før åbning).",
+  "new_signals": 0,
+  "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-16T01:19:58+00:00"
+  "time_utc": "2026-12-16T14:29:40+00:00"
  },
  "lots": {
   "cf-20036855-1de811b991": {
