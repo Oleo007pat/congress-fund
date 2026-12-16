@@ -373,3 +373,6 @@ ts_utc,kind,doc_id,member,owner,ticker,symbol,filing_date,txn_date,trade_type,am
 2026-12-16T01:19:58+00:00,order,20037936,Jonathan Jackson,,ELF,ELF,,,,,,,submitted,,,,,buy,opg,,9,cf-20037936-c225c3feed,9de098e3-d18e-4a2b-91e3-d324d424719a,accepted,,,,0,0
 2026-12-16T01:19:58+00:00,signal,20037936,Jonathan Jackson,joint,PANW,PANW,2026-12-14,2026-11-17,buy,50001,100000.0,skipped,sprunget over: kursen er steget 42.1 % siden handelsdagen (grænse 10 %),309.29,2026-11-17,439.64,42.14,,,,,,,,,,,1,0
 2026-12-16T01:19:58+00:00,signal,20037936,Jonathan Jackson,spouse,PANW,PANW,2026-12-14,2026-11-19,buy,15001,50000.0,skipped,sprunget over: kursen er steget 21.5 % siden handelsdagen (grænse 10 %),361.73,2026-11-19,439.64,21.54,,,,,,,,,,,1,0
+2026-12-16T16:04:43+00:00,fill,20037936,Jonathan Jackson,,,ELF,,,,,,,ordre expired,,,,,buy,,,,cf-20037936-c225c3feed,9de098e3-d18e-4a2b-91e3-d324d424719a,expired,0,,,0,0
+2026-12-16T16:04:43+00:00,fill,20038015,David J. Taylor,,,JPM,,,,,,,ordre expired,,,,,buy,,,,cf-20038015-cf30566f60,8d444657-bff8-4cda-a206-8e1645a5437c,expired,0,,,0,0
+2026-12-16T16:04:43+00:00,fill,20038015,David J. Taylor,,,JPM,,,,,,,ordre expired,,,,,buy,,,,cf-20038015-dd41f33d2d,53a8f2fa-3e16-4568-91ab-549e75e81eb3,expired,0,,,0,0
