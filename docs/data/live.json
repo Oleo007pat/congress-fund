@@ -21,7 +21,8 @@
    "2026-12-11",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "fund": [
    100.0,
@@ -44,7 +45,8 @@
    99.8923,
    99.8689,
    99.8571,
-   99.8517
+   99.8517,
+   99.8571
   ],
   "spy": [
    100.0,
@@ -67,208 +69,209 @@
    96.5172,
    95.4416,
    94.2291,
-   94.3181
+   94.3181,
+   95.2664
   ]
  },
  "decisions": [
   {
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -13.0 % (grænse 10 %), kilde dagskurs",
+   "ticker": "YETI"
+  },
+  {
    "decision": "skipped",
-   "filed": "2026-12-14",
-   "member": "Jonathan Jackson",
-   "reason": "sprunget over: kursen er steget 21.5 % siden handelsdagen (grænse 10 %)",
-   "ticker": "PANW"
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "sprunget over: kursen er steget 33.3 % siden handelsdagen (grænse 10 %)",
+   "ticker": "WDC"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -13.0 % (grænse 10 %), kilde dagskurs",
+   "ticker": "UFPI"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -9.6 % (grænse 10 %), kilde dagskurs",
+   "ticker": "DSGX"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -7.0 % (grænse 10 %), kilde dagskurs",
+   "ticker": "DSGX"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 4057 USD, kurs steget -3.1 % (grænse 10 %), kilde dagskurs",
+   "ticker": "COO"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget +5.1 % (grænse 10 %), kilde dagskurs",
+   "ticker": "TSLA"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -4.0 % (grænse 10 %), kilde dagskurs",
+   "ticker": "TTWO"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-14",
-   "member": "Jonathan Jackson",
-   "reason": "sprunget over: kursen er steget 42.1 % siden handelsdagen (grænse 10 %)",
-   "ticker": "PANW"
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "sprunget over: kursen er steget 23.2 % siden handelsdagen (grænse 10 %)",
+   "ticker": "SKYD"
   },
   {
    "decision": "taken",
-   "filed": "2026-12-14",
-   "member": "Jonathan Jackson",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -6.0 % (grænse 10 %), kilde dagskurs",
-   "ticker": "ELF"
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -17.4 % (grænse 10 %), kilde dagskurs",
+   "ticker": "SHAK"
   },
   {
    "decision": "taken",
-   "filed": "2026-12-10",
-   "member": "David J. Taylor",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -7.1 % (grænse 10 %), kilde dagskurs",
-   "ticker": "JPM"
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -10.2 % (grænse 10 %), kilde dagskurs",
+   "ticker": "PBT"
   },
   {
    "decision": "taken",
-   "filed": "2026-12-10",
-   "member": "David J. Taylor",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -7.1 % (grænse 10 %), kilde dagskurs",
-   "ticker": "JPM"
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget +9.4 % (grænse 10 %), kilde dagskurs",
+   "ticker": "OKTA"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -2.3 % (grænse 10 %), kilde dagskurs",
+   "ticker": "NVS"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget +8.7 % (grænse 10 %), kilde dagskurs",
+   "ticker": "NEO"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -5.5 % (grænse 10 %), kilde dagskurs",
+   "ticker": "NHI"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "sprunget over: kursen er steget 13.0 % siden handelsdagen (grænse 10 %)",
+   "ticker": "MOS"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "sprunget over: kursen er steget 11.1 % siden handelsdagen (grænse 10 %)",
+   "ticker": "KLAC"
   },
   {
    "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "John J Mr McGuire",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "MSFT"
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "ingen brugbar referencekurs (ref_missing_no_bar_on_or_before_txn_date)",
+   "ticker": "IP"
   },
   {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "John J Mr McGuire",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "MU"
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -15.2 % (grænse 10 %), kilde dagskurs",
+   "ticker": "GIS"
   },
   {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "John J Mr McGuire",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "AVGO"
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -2.7 % (grænse 10 %), kilde dagskurs",
+   "ticker": "FDS"
   },
   {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "John J Mr McGuire",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "AMZN"
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget +0.5 % (grænse 10 %), kilde dagskurs",
+   "ticker": "EIX"
   },
   {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "GWW"
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -10.2 % (grænse 10 %), kilde dagskurs",
+   "ticker": "DB"
   },
   {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "PFE"
+   "decision": "skipped",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "sprunget over: kursen er steget 16.1 % siden handelsdagen (grænse 10 %)",
+   "ticker": "DELL"
   },
   {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "PFE"
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -21.2 % (grænse 10 %), kilde dagskurs",
+   "ticker": "CYTK"
   },
   {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "NVDA"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "NVDA"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "NVDA"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "MSFT"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "META"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "META"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "MRVL"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "GEHC"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "GEHC"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "BEP"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "AAPL"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "AAPL"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-08",
-   "member": "Maria Elvira Salazar",
-   "reason": "for sent: indgang ville ligge 8 dage efter indberetningen (maks 7)",
-   "ticker": "AMZN"
+   "decision": "taken",
+   "filed": "2026-12-15",
+   "member": "Gilbert Cisneros",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget +2.5 % (grænse 10 %), kilde dagskurs",
+   "ticker": "CRWD"
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-16T16:04:43+00:00",
+ "generated_at": "2026-12-17T09:57:30+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. ordre cf-20037936-c225c3feed expired: ingen handel ordre cf-20038015-cf30566f60 expired: ingen handel ordre cf-20038015-dd41f33d2d expired: ingen handel Nye indberetninger afventer: markedet er åbent: market-on-open kan ikke sendes.",
-  "new_signals": 0,
-  "orders_sent": 0,
+  "filings_checked": 3,
+  "message": "Kørslen er gennemført. 3 nye indberetninger, 41 nye købssignaler, 29 ordrer sendt.",
+  "new_signals": 41,
+  "orders_sent": 29,
   "status": "ok",
-  "time_utc": "2026-12-16T16:04:43+00:00"
+  "time_utc": "2026-12-17T09:57:30+00:00"
  },
- "latest_equity": 99851.71,
+ "latest_equity": 99857.1,
  "positions": [
   {
-   "current_price": 419.595,
+   "current_price": 422.29,
    "entered": "2026-11-20",
    "entry_price": 493.74,
    "filed": "2026-11-18",
    "member": "Michael Rulli",
    "owner": "self",
    "planned_exit": "2027-05-20",
-   "return_pct": -15.02,
+   "return_pct": -14.47,
    "simulated": true,
    "ticker": "MSFT"
   }
@@ -290,8 +293,8 @@
   "name": "v1_hold6m_amount_x10"
  },
  "total_return": {
-  "excess_pct_points": 5.53,
-  "fund_pct": -0.15,
-  "spy_pct": -5.68
+  "excess_pct_points": 4.59,
+  "fund_pct": -0.14,
+  "spy_pct": -4.73
  }
 }
