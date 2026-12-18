@@ -48,7 +48,7 @@
    99.8571,
    99.8517,
    99.8571,
-   99.9117
+   99.9107
   ],
   "spy": [
    100.0,
@@ -254,17 +254,17 @@
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-18T09:43:12+00:00",
+ "generated_at": "2026-12-18T11:26:29+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 3,
-  "message": "Kørslen er gennemført. 3 nye indberetninger, 2 nye købssignaler, 2 ordrer sendt. ordre cf-20037978-889c3474a2 expired: ingen handel ordre cf-20038026-198a1f862a expired: ingen handel ordre cf-20038026-2a41627cf4 expired: ingen handel ordre cf-20038026-2ce18ab2ba expired: ingen handel ordre cf-20038026-2dc02dd662 expired: ingen handel ordre cf-20038026-2f80195c0f expired: ingen handel ordre cf-20038026-314dcb2c1f expired: ingen handel ordre cf-20038026-3acf3efcc3 expired: ingen handel ordre cf-20038026-3eedf0bd54 expired: ingen handel ordre cf-20038026-481202a87b expired: ingen handel ordre cf-20038026-5822ab4931 expired: ingen handel ordre cf-20038026-6135314e01 expired: ingen handel ordre cf-20038026-6472ca9240 expired: ingen handel ordre cf-20038026-66d27ddfb7 expired: ingen handel ordre cf-20038026-8849fac8fd expired: ingen handel ordre cf-20038026-98d079b0b3 expired: ingen handel ordre cf-20038026-a9782527c4 expired: ingen handel ordre cf-20038026-b25eb6d32d expired: ingen handel ordre cf-20038026-bdfa6b81f5 expired: ingen handel ordre cf-20038026-be72fc346f expired: ingen handel ordre cf-20038026-c697a18118 expired: ingen handel ordre cf-20038026-e797bf280f expired: ingen handel ordre cf-20038026-ecfaf871bf expired: ingen handel ordre cf-20038026-efd5ec9019 expired: ingen handel ordre cf-20038026-ff28a289cd expired: ingen handel",
-  "new_signals": 2,
-  "orders_sent": 2,
+  "filings_checked": 0,
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
+  "new_signals": 0,
+  "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-18T09:43:12+00:00"
+  "time_utc": "2026-12-18T11:26:29+00:00"
  },
- "latest_equity": 99911.73,
+ "latest_equity": 99910.71,
  "positions": [
   {
    "current_price": 439.2,
@@ -291,14 +291,14 @@
    "ticker": "YETI"
   },
   {
-   "current_price": 207.22,
+   "current_price": 206.71,
    "entered": "2026-12-17",
    "entry_price": 201.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 2.84,
+   "return_pct": 2.59,
    "simulated": false,
    "ticker": "TTWO"
   },
