@@ -446,3 +446,13 @@ year,doc_id,member,state_dst,owner,asset,ticker,asset_type,asset_type_source,typ
 2026,20038026,Gilbert Cisneros,CA31,self,WUXI APPTEC CO REG SHS H (WUXIF),WUXIF,ST,code,buy,2026-11-13,2026-12-11,2026-12-15,1001,15000,,Ticker 2359 HK,150 Main Street Trust > Bank of America,,,New,False,False,,,,True,kode ST,new_2022,plain
 2026,20038026,Gilbert Cisneros,CA31,self,"YETI Holdings, Inc. Common Stock (YETI)",YETI,ST,code,buy,2026-11-12,2026-12-11,2026-12-15,1001,15000,,,150 Main Street Trust > Bank of America,,,New,False,False,,,,True,kode ST,new_2022,plain
 2026,20038054,William R. Timmons,SC04,self,Space Exploration Technologies Corp. - Class A Common Stock (SPCX),SPCX,ST,code,sell,2026-11-17,2026-11-19,2026-12-15,50001,100000,,,SCH Invest,,,New,False,False,,,,True,kode ST,new_2022,plain
+2026,20021826,Grace Meng,NY06,dependent child,Alphabet Inc. - Class A Common Stock (GOOGL),GOOGL,ST,code,buy,2026-11-20,2026-11-20,2026-12-16,1001,15000,,,ETrade - Custodian UTMA/UGMA,,,New,False,False,,,,True,kode ST,new_2022,plain
+2026,20021826,Grace Meng,NY06,joint,Alphabet Inc. - Class A Common Stock (GOOGL),GOOGL,ST,code,buy,2026-11-20,2026-11-20,2026-12-16,1001,15000,,,ETrade - Joint,,,New,False,False,,,,True,kode ST,new_2022,plain
+2026,20021826,Grace Meng,NY06,spouse,"L3Harris Technologies, Inc. Common Stock (LHX)",LHX,ST,code,sell,2026-11-16,2026-11-16,2026-12-16,1001,15000,,,Etrade Brokerage,,,New,False,False,,,,True,kode ST,new_2022,plain
+2026,20037968,Mark Messmer,IN08,self,SVB&T CORP (SVBT),SVBT,ST,code,sell,2026-11-20,2026-11-20,2026-12-16,1001,15000,,,D.A. Davidson account,,,New,False,False,,,,True,kode ST,new_2022,plain
+2026,20038024,Scott H. Peters,CA50,spouse,Fairfield-Suisun CA SCH,,GS,code,sell,2026-11-20,2026-11-30,2026-12-16,500001,1000000,,,,,,New,False,False,,,,False,ingen ticker,new_2022,plain
+2026,20038024,Scott H. Peters,CA50,spouse,Los Angeles CNTY EXCISE,,GS,code,sell,2026-11-06,2026-11-30,2026-12-16,500001,1000000,,,,,,New,False,False,,,,False,ingen ticker,new_2022,plain
+2026,20038024,Scott H. Peters,CA50,spouse,Santa Rosa CA Wtr Util,,GS,code,buy,2026-11-19,2026-11-30,2026-12-16,250001,500000,,,,,,New,False,False,,,,False,ingen ticker,new_2022,plain
+2026,20038024,Scott H. Peters,CA50,spouse,U.S. Treasury Bill,,GS,code,buy,2026-11-23,2026-11-30,2026-12-16,100001,250000,,,,,,New,False,False,,,,False,ingen ticker,new_2022,plain
+2026,20038024,Scott H. Peters,CA50,spouse,U.S. Treasury Bill,,GS,code,buy,2026-11-02,2026-11-30,2026-12-16,50001,100000,,,,,,New,False,False,,,,False,ingen ticker,new_2022,plain
+2026,20038024,Scott H. Peters,CA50,spouse,U.S. Treasury Bill,,GS,code,buy,2026-11-09,2026-11-30,2026-12-16,100001,250000,,,,,,New,False,False,,,,False,ingen ticker,new_2022,plain
