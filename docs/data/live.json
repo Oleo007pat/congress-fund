@@ -23,7 +23,8 @@
    "2026-12-15",
    "2026-12-16",
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-21"
   ],
   "fund": [
    100.0,
@@ -48,7 +49,8 @@
    99.8571,
    99.8517,
    99.8571,
-   99.9107
+   99.9107,
+   99.9447
   ],
   "spy": [
    100.0,
@@ -73,10 +75,32 @@
    94.2291,
    94.3181,
    95.2664,
-   98.0923
+   98.0923,
+   99.5416
   ]
  },
  "decisions": [
+  {
+   "decision": "skipped",
+   "filed": "2026-12-17",
+   "member": "Thomas H. Kean",
+   "reason": "sprunget over: kursen er steget 13.3 % siden handelsdagen (grænse 10 %)",
+   "ticker": "TLN"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-17",
+   "member": "Thomas H. Kean",
+   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -6.4 % (grænse 10 %), kilde dagskurs",
+   "ticker": "MTZ"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-17",
+   "member": "Thomas H. Kean",
+   "reason": "sprunget over: kursen er steget 34.4 % siden handelsdagen (grænse 10 %)",
+   "ticker": "AKAM"
+  },
   {
    "decision": "taken",
    "filed": "2026-12-16",
@@ -230,99 +254,78 @@
    "member": "Gilbert Cisneros",
    "reason": "køb (submitted, whole): mål 999 USD, kurs steget -2.7 % (grænse 10 %), kilde dagskurs",
    "ticker": "FDS"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget +0.5 % (grænse 10 %), kilde dagskurs",
-   "ticker": "EIX"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -10.2 % (grænse 10 %), kilde dagskurs",
-   "ticker": "DB"
-  },
-  {
-   "decision": "skipped",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "sprunget over: kursen er steget 16.1 % siden handelsdagen (grænse 10 %)",
-   "ticker": "DELL"
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-18T11:26:29+00:00",
+ "generated_at": "2026-12-21T10:43:12+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
-  "new_signals": 0,
-  "orders_sent": 0,
+  "filings_checked": 2,
+  "message": "Kørslen er gennemført. 2 nye indberetninger, 3 nye købssignaler, 1 ordrer sendt. ordre cf-20021826-53629fbd03 expired: ingen handel ordre cf-20021826-8efd1f218b expired: ingen handel",
+  "new_signals": 3,
+  "orders_sent": 1,
   "status": "ok",
-  "time_utc": "2026-12-18T11:26:29+00:00"
+  "time_utc": "2026-12-21T10:43:12+00:00"
  },
- "latest_equity": 99910.71,
+ "latest_equity": 99944.74,
  "positions": [
   {
-   "current_price": 439.2,
+   "current_price": 452.15,
    "entered": "2026-11-20",
    "entry_price": 493.74,
    "filed": "2026-11-18",
    "member": "Michael Rulli",
    "owner": "self",
    "planned_exit": "2027-05-20",
-   "return_pct": -11.05,
+   "return_pct": -8.42,
    "simulated": true,
    "ticker": "MSFT"
   },
   {
-   "current_price": 33.17,
+   "current_price": 32.86,
    "entered": "2026-12-17",
    "entry_price": 33.31,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": -0.42,
+   "return_pct": -1.35,
    "simulated": false,
    "ticker": "YETI"
   },
   {
-   "current_price": 206.71,
+   "current_price": 211.08,
    "entered": "2026-12-17",
    "entry_price": 201.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 2.59,
+   "return_pct": 4.75,
    "simulated": false,
    "ticker": "TTWO"
   },
   {
-   "current_price": 63.38,
+   "current_price": 63.53,
    "entered": "2026-12-17",
    "entry_price": 62.38,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 1.6,
+   "return_pct": 1.84,
    "simulated": false,
    "ticker": "EIX"
   },
   {
-   "current_price": 78.6,
+   "current_price": 78.76,
    "entered": "2026-12-17",
    "entry_price": 78.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 0.13,
+   "return_pct": 0.33,
    "simulated": false,
    "ticker": "BNS"
   }
@@ -344,8 +347,8 @@
   "name": "v1_hold6m_amount_x10"
  },
  "total_return": {
-  "excess_pct_points": 1.82,
-  "fund_pct": -0.09,
-  "spy_pct": -1.91
+  "excess_pct_points": 0.4,
+  "fund_pct": -0.06,
+  "spy_pct": -0.46
  }
 }

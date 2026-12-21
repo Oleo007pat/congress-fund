@@ -7,12 +7,12 @@
  },
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
-  "new_signals": 0,
-  "orders_sent": 0,
+  "filings_checked": 2,
+  "message": "Kørslen er gennemført. 2 nye indberetninger, 3 nye købssignaler, 1 ordrer sendt. ordre cf-20021826-53629fbd03 expired: ingen handel ordre cf-20021826-8efd1f218b expired: ingen handel",
+  "new_signals": 3,
+  "orders_sent": 1,
   "status": "ok",
-  "time_utc": "2026-12-18T11:26:29+00:00"
+  "time_utc": "2026-12-21T10:43:12+00:00"
  },
  "lots": {
   "cf-20036855-1de811b991": {
@@ -134,56 +134,30 @@
   }
  },
  "pending_orders": {
-  "cf-20021826-53629fbd03": {
-   "client_order_id": "cf-20021826-53629fbd03",
-   "est_cost": 856.5552,
-   "lot_id": "cf-20021826-53629fbd03",
+  "cf-20038047-a221f648a0": {
+   "client_order_id": "cf-20038047-a221f648a0",
+   "est_cost": 945.6930000000001,
+   "lot_id": "cf-20038047-a221f648a0",
    "mode": "whole",
    "notional": null,
-   "order_id": "1373ded9-29b6-4123-812e-cf276f8db61a",
-   "qty": "3",
+   "order_id": "3d553487-242e-4123-829f-acb9517ce8d7",
+   "qty": "5",
    "seed": {
     "amount_mid": 8000.5,
-    "doc_id": "20021826",
+    "doc_id": "20038047",
     "exit_rule": "hold_6m",
-    "filing_date": "2026-12-16",
-    "member": "Grace Meng",
-    "member_canon": "Grace Meng",
-    "owner": "joint",
-    "raw_ticker": "GOOGL",
-    "symbol": "GOOGL",
-    "txn_date": "2026-11-20"
+    "filing_date": "2026-12-17",
+    "member": "Thomas H. Kean",
+    "member_canon": "Thomas H. Kean",
+    "owner": "self",
+    "raw_ticker": "MTZ",
+    "symbol": "MTZ",
+    "txn_date": "2026-11-03"
    },
-   "session": "2026-12-18",
+   "session": "2026-12-21",
    "side": "buy",
-   "submitted_at": "2026-12-18T09:43:12+00:00",
-   "symbol": "GOOGL",
-   "tif": "opg"
-  },
-  "cf-20021826-8efd1f218b": {
-   "client_order_id": "cf-20021826-8efd1f218b",
-   "est_cost": 856.5552,
-   "lot_id": "cf-20021826-8efd1f218b",
-   "mode": "whole",
-   "notional": null,
-   "order_id": "e40c2c59-0f68-477a-ae02-57e6ca18d61b",
-   "qty": "3",
-   "seed": {
-    "amount_mid": 8000.5,
-    "doc_id": "20021826",
-    "exit_rule": "hold_6m",
-    "filing_date": "2026-12-16",
-    "member": "Grace Meng",
-    "member_canon": "Grace Meng",
-    "owner": "dependent child",
-    "raw_ticker": "GOOGL",
-    "symbol": "GOOGL",
-    "txn_date": "2026-11-20"
-   },
-   "session": "2026-12-18",
-   "side": "buy",
-   "submitted_at": "2026-12-18T09:43:12+00:00",
-   "symbol": "GOOGL",
+   "submitted_at": "2026-12-21T10:43:12+00:00",
+   "symbol": "MTZ",
    "tif": "opg"
   }
  },
@@ -358,6 +332,11 @@
    "seen_at": "2026-12-16T01:19:58+00:00",
    "status": "parsed"
   },
+  "20038013": {
+   "filing_date": "2026-12-17",
+   "seen_at": "2026-12-21T10:43:12+00:00",
+   "status": "parsed"
+  },
   "20038015": {
    "filing_date": "2026-12-10",
    "seen_at": "2026-12-16T01:19:58+00:00",
@@ -376,6 +355,11 @@
   "20038041": {
    "filing_date": "2026-12-14",
    "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "parsed"
+  },
+  "20038047": {
+   "filing_date": "2026-12-17",
+   "seen_at": "2026-12-21T10:43:12+00:00",
    "status": "parsed"
   },
   "20038054": {

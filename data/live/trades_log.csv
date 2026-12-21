@@ -539,3 +539,14 @@ ts_utc,kind,doc_id,member,owner,ticker,symbol,filing_date,txn_date,trade_type,am
 2026-12-18T09:43:12+00:00,order,20021826,Grace Meng,,GOOGL,GOOGL,,,,,,,submitted,,,,,buy,opg,,3,cf-20021826-8efd1f218b,e40c2c59-0f68-477a-ae02-57e6ca18d61b,pending_new,,,,0,0
 2026-12-18T09:43:12+00:00,signal,20021826,Grace Meng,joint,GOOGL,GOOGL,2026-12-16,2026-11-20,buy,1001,15000.0,taken,"køb (submitted, whole): mål 999 USD, kurs steget +5.6 % (grænse 10 %), kilde dagskurs",265.09,2026-11-20,279.92,5.59,,,,,,,,,,,1,0
 2026-12-18T09:43:12+00:00,order,20021826,Grace Meng,,GOOGL,GOOGL,,,,,,,submitted,,,,,buy,opg,,3,cf-20021826-53629fbd03,1373ded9-29b6-4123-812e-cf276f8db61a,pending_new,,,,0,0
+2026-12-21T10:43:12+00:00,fill,20021826,Grace Meng,,,GOOGL,,,,,,,ordre expired,,,,,buy,,,,cf-20021826-53629fbd03,1373ded9-29b6-4123-812e-cf276f8db61a,expired,0,,,0,0
+2026-12-21T10:43:12+00:00,fill,20021826,Grace Meng,,,GOOGL,,,,,,,ordre expired,,,,,buy,,,,cf-20021826-8efd1f218b,e40c2c59-0f68-477a-ae02-57e6ca18d61b,expired,0,,,0,0
+2026-12-21T10:43:12+00:00,signal,20038013,Steve Cohen,self,,,2026-12-17,2026-11-27,buy,250001,500000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-21T10:43:12+00:00,signal,20038047,Thomas H. Kean,self,ESAB,,2026-12-17,2026-11-12,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-21T10:43:12+00:00,signal,20038047,Thomas H. Kean,self,FIS,,2026-12-17,2026-11-10,sell,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-21T10:43:12+00:00,signal,20038047,Thomas H. Kean,self,NVT,,2026-12-17,2026-11-03,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-21T10:43:12+00:00,signal,20038047,Thomas H. Kean,self,SYK,,2026-12-17,2026-11-30,partial_sale,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-21T10:43:12+00:00,signal,20038047,Thomas H. Kean,self,AKAM,AKAM,2026-12-17,2026-11-25,buy,1001,15000.0,skipped,sprunget over: kursen er steget 34.4 % siden handelsdagen (grænse 10 %),88.66,2026-11-25,119.17,34.41,,,,,,,,,,,1,0
+2026-12-21T10:43:12+00:00,signal,20038047,Thomas H. Kean,self,MTZ,MTZ,2026-12-17,2026-11-03,buy,1001,15000.0,taken,"køb (submitted, whole): mål 999 USD, kurs steget -6.4 % (grænse 10 %), kilde dagskurs",198.1,2026-11-03,185.43,-6.4,,,,,,,,,,,1,0
+2026-12-21T10:43:12+00:00,order,20038047,Thomas H. Kean,,MTZ,MTZ,,,,,,,submitted,,,,,buy,opg,,5,cf-20038047-a221f648a0,3d553487-242e-4123-829f-acb9517ce8d7,pending_new,,,,0,0
+2026-12-21T10:43:12+00:00,signal,20038047,Thomas H. Kean,self,TLN,TLN,2026-12-17,2026-11-10,buy,1001,15000.0,skipped,sprunget over: kursen er steget 13.3 % siden handelsdagen (grænse 10 %),361.18,2026-11-10,409.15,13.28,,,,,,,,,,,1,0
