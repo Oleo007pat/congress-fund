@@ -7,12 +7,12 @@
  },
  "last_run": {
   "dry_run": false,
-  "filings_checked": 2,
-  "message": "Kørslen er gennemført. 2 nye indberetninger, 3 nye købssignaler, 1 ordrer sendt. ordre cf-20021826-53629fbd03 expired: ingen handel ordre cf-20021826-8efd1f218b expired: ingen handel",
-  "new_signals": 3,
-  "orders_sent": 1,
+  "filings_checked": 0,
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
+  "new_signals": 0,
+  "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-21T10:43:12+00:00"
+  "time_utc": "2026-12-21T13:10:08+00:00"
  },
  "lots": {
   "cf-20036855-1de811b991": {
