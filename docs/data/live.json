@@ -52,7 +52,7 @@
    99.8571,
    99.9107,
    99.9442,
-   99.9621
+   99.9629
   ],
   "spy": [
    100.0,
@@ -260,17 +260,17 @@
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-22T10:21:53+00:00",
+ "generated_at": "2026-12-22T12:47:19+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 7,
-  "message": "Kørslen er gennemført. 7 nye indberetninger, 20 nye købssignaler, 11 ordrer sendt. 5 indberetninger var ikke læsbare (scannet) og blev sprunget over. ordre cf-20038047-a221f648a0 expired: ingen handel",
-  "new_signals": 20,
-  "orders_sent": 11,
+  "filings_checked": 0,
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
+  "new_signals": 0,
+  "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-22T10:21:53+00:00"
+  "time_utc": "2026-12-22T12:47:19+00:00"
  },
- "latest_equity": 99962.05,
+ "latest_equity": 99962.89,
  "positions": [
   {
    "current_price": 458.76,
@@ -297,26 +297,26 @@
    "ticker": "YETI"
   },
   {
-   "current_price": 212.0,
+   "current_price": 210.92,
    "entered": "2026-12-17",
    "entry_price": 201.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 5.21,
+   "return_pct": 4.67,
    "simulated": false,
    "ticker": "TTWO"
   },
   {
-   "current_price": 63.78,
+   "current_price": 64.08,
    "entered": "2026-12-17",
    "entry_price": 62.38,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 2.24,
+   "return_pct": 2.73,
    "simulated": false,
    "ticker": "EIX"
   },
