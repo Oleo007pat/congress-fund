@@ -7,12 +7,12 @@
  },
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
-  "new_signals": 0,
-  "orders_sent": 0,
+  "filings_checked": 7,
+  "message": "Kørslen er gennemført. 7 nye indberetninger, 20 nye købssignaler, 11 ordrer sendt. 5 indberetninger var ikke læsbare (scannet) og blev sprunget over. ordre cf-20038047-a221f648a0 expired: ingen handel",
+  "new_signals": 20,
+  "orders_sent": 11,
   "status": "ok",
-  "time_utc": "2026-12-21T13:10:08+00:00"
+  "time_utc": "2026-12-22T10:21:53+00:00"
  },
  "lots": {
   "cf-20036855-1de811b991": {
@@ -134,30 +134,290 @@
   }
  },
  "pending_orders": {
-  "cf-20038047-a221f648a0": {
-   "client_order_id": "cf-20038047-a221f648a0",
-   "est_cost": 945.6930000000001,
-   "lot_id": "cf-20038047-a221f648a0",
+  "cf-20038037-0a2d71a929": {
+   "client_order_id": "cf-20038037-0a2d71a929",
+   "est_cost": 945.1728,
+   "lot_id": "cf-20038037-0a2d71a929",
    "mode": "whole",
    "notional": null,
-   "order_id": "3d553487-242e-4123-829f-acb9517ce8d7",
-   "qty": "5",
+   "order_id": "3816b396-9b94-4e5b-9022-31c7d1372619",
+   "qty": "11",
    "seed": {
     "amount_mid": 8000.5,
-    "doc_id": "20038047",
+    "doc_id": "20038037",
     "exit_rule": "hold_6m",
-    "filing_date": "2026-12-17",
-    "member": "Thomas H. Kean",
-    "member_canon": "Thomas H. Kean",
-    "owner": "self",
-    "raw_ticker": "MTZ",
-    "symbol": "MTZ",
-    "txn_date": "2026-11-03"
+    "filing_date": "2026-12-18",
+    "member": "Dan Newhouse",
+    "member_canon": "Dan Newhouse",
+    "owner": "spouse",
+    "raw_ticker": "ALB",
+    "symbol": "ALB",
+    "txn_date": "2026-12-11"
    },
-   "session": "2026-12-21",
+   "session": "2026-12-22",
    "side": "buy",
-   "submitted_at": "2026-12-21T10:43:12+00:00",
-   "symbol": "MTZ",
+   "submitted_at": "2026-12-22T10:21:53+00:00",
+   "symbol": "ALB",
+   "tif": "opg"
+  },
+  "cf-20038037-21522f3f97": {
+   "client_order_id": "cf-20038037-21522f3f97",
+   "est_cost": 925.65,
+   "lot_id": "cf-20038037-21522f3f97",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "32a29b21-21f1-4dd4-8860-71629e5d9c0e",
+   "qty": "6",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038037",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-18",
+    "member": "Dan Newhouse",
+    "member_canon": "Dan Newhouse",
+    "owner": "spouse",
+    "raw_ticker": "BKNG",
+    "symbol": "BKNG",
+    "txn_date": "2026-12-11"
+   },
+   "session": "2026-12-22",
+   "side": "buy",
+   "submitted_at": "2026-12-22T10:21:53+00:00",
+   "symbol": "BKNG",
+   "tif": "opg"
+  },
+  "cf-20038037-31367becc2": {
+   "client_order_id": "cf-20038037-31367becc2",
+   "est_cost": 687.5616,
+   "lot_id": "cf-20038037-31367becc2",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "f2c6792b-5ceb-4d62-aba8-9ba5c8ca2991",
+   "qty": "2",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038037",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-18",
+    "member": "Dan Newhouse",
+    "member_canon": "Dan Newhouse",
+    "owner": "spouse",
+    "raw_ticker": "ETN",
+    "symbol": "ETN",
+    "txn_date": "2026-12-11"
+   },
+   "session": "2026-12-22",
+   "side": "buy",
+   "submitted_at": "2026-12-22T10:21:53+00:00",
+   "symbol": "ETN",
+   "tif": "opg"
+  },
+  "cf-20038037-3d7ffa553e": {
+   "client_order_id": "cf-20038037-3d7ffa553e",
+   "est_cost": 980.8319999999999,
+   "lot_id": "cf-20038037-3d7ffa553e",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "290a7a19-acf1-43e6-9837-dd1e13dde658",
+   "qty": "20",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038037",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-18",
+    "member": "Dan Newhouse",
+    "member_canon": "Dan Newhouse",
+    "owner": "spouse",
+    "raw_ticker": "BKR",
+    "symbol": "BKR",
+    "txn_date": "2026-12-11"
+   },
+   "session": "2026-12-22",
+   "side": "buy",
+   "submitted_at": "2026-12-22T10:21:53+00:00",
+   "symbol": "BKR",
+   "tif": "opg"
+  },
+  "cf-20038037-47247bb47c": {
+   "client_order_id": "cf-20038037-47247bb47c",
+   "est_cost": 983.9124000000002,
+   "lot_id": "cf-20038037-47247bb47c",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "ba3923be-ae83-4f7a-baf9-aa9d9c97e5b9",
+   "qty": "9",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038037",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-18",
+    "member": "Dan Newhouse",
+    "member_canon": "Dan Newhouse",
+    "owner": "spouse",
+    "raw_ticker": "AEE",
+    "symbol": "AEE",
+    "txn_date": "2026-12-11"
+   },
+   "session": "2026-12-22",
+   "side": "buy",
+   "submitted_at": "2026-12-22T10:21:53+00:00",
+   "symbol": "AEE",
+   "tif": "opg"
+  },
+  "cf-20038037-6e44a78a4d": {
+   "client_order_id": "cf-20038037-6e44a78a4d",
+   "est_cost": 881.1576,
+   "lot_id": "cf-20038037-6e44a78a4d",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "1f89acb0-1491-4ce4-9055-2ddc0816b8b7",
+   "qty": "4",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038037",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-18",
+    "member": "Dan Newhouse",
+    "member_canon": "Dan Newhouse",
+    "owner": "spouse",
+    "raw_ticker": "ADSK",
+    "symbol": "ADSK",
+    "txn_date": "2026-12-11"
+   },
+   "session": "2026-12-22",
+   "side": "buy",
+   "submitted_at": "2026-12-22T10:21:53+00:00",
+   "symbol": "ADSK",
+   "tif": "opg"
+  },
+  "cf-20038037-7d6dca94c1": {
+   "client_order_id": "cf-20038037-7d6dca94c1",
+   "est_cost": 593.0688,
+   "lot_id": "cf-20038037-7d6dca94c1",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "a0f7960c-440b-433b-ade8-659ff3ed83cd",
+   "qty": "1",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038037",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-18",
+    "member": "Dan Newhouse",
+    "member_canon": "Dan Newhouse",
+    "owner": "spouse",
+    "raw_ticker": "CAT",
+    "symbol": "CAT",
+    "txn_date": "2026-12-11"
+   },
+   "session": "2026-12-22",
+   "side": "buy",
+   "submitted_at": "2026-12-22T10:21:53+00:00",
+   "symbol": "CAT",
+   "tif": "opg"
+  },
+  "cf-20038037-8f410253a2": {
+   "client_order_id": "cf-20038037-8f410253a2",
+   "est_cost": 916.5618,
+   "lot_id": "cf-20038037-8f410253a2",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "6caac57f-0ea6-460a-b76e-9fa7b77de17d",
+   "qty": "3",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038037",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-18",
+    "member": "Dan Newhouse",
+    "member_canon": "Dan Newhouse",
+    "owner": "spouse",
+    "raw_ticker": "AXP",
+    "symbol": "AXP",
+    "txn_date": "2026-12-11"
+   },
+   "session": "2026-12-22",
+   "side": "buy",
+   "submitted_at": "2026-12-22T10:21:53+00:00",
+   "symbol": "AXP",
+   "tif": "opg"
+  },
+  "cf-20038037-b08a3d359c": {
+   "client_order_id": "cf-20038037-b08a3d359c",
+   "est_cost": 1010.7180000000001,
+   "lot_id": "cf-20038037-b08a3d359c",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "1575c42f-4223-4ee4-8f91-911698095a8f",
+   "qty": "6",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038037",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-18",
+    "member": "Dan Newhouse",
+    "member_canon": "Dan Newhouse",
+    "owner": "spouse",
+    "raw_ticker": "QCOM",
+    "symbol": "QCOM",
+    "txn_date": "2026-12-11"
+   },
+   "session": "2026-12-22",
+   "side": "buy",
+   "submitted_at": "2026-12-22T10:21:53+00:00",
+   "symbol": "QCOM",
+   "tif": "opg"
+  },
+  "cf-20038037-d0594e009f": {
+   "client_order_id": "cf-20038037-d0594e009f",
+   "est_cost": 1003.5168000000002,
+   "lot_id": "cf-20038037-d0594e009f",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "684183a8-7d0b-4b7b-bc33-c03045ae9f26",
+   "qty": "13",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038037",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-18",
+    "member": "Dan Newhouse",
+    "member_canon": "Dan Newhouse",
+    "owner": "spouse",
+    "raw_ticker": "DECK",
+    "symbol": "DECK",
+    "txn_date": "2026-12-11"
+   },
+   "session": "2026-12-22",
+   "side": "buy",
+   "submitted_at": "2026-12-22T10:21:53+00:00",
+   "symbol": "DECK",
+   "tif": "opg"
+  },
+  "cf-20038037-e897ef55c7": {
+   "client_order_id": "cf-20038037-e897ef55c7",
+   "est_cost": 972.315,
+   "lot_id": "cf-20038037-e897ef55c7",
+   "mode": "whole",
+   "notional": null,
+   "order_id": "b793c51b-685e-471c-a81f-2ea2626995dc",
+   "qty": "3",
+   "seed": {
+    "amount_mid": 8000.5,
+    "doc_id": "20038037",
+    "exit_rule": "hold_6m",
+    "filing_date": "2026-12-18",
+    "member": "Dan Newhouse",
+    "member_canon": "Dan Newhouse",
+    "owner": "spouse",
+    "raw_ticker": "AMAT",
+    "symbol": "AMAT",
+    "txn_date": "2026-12-11"
+   },
+   "session": "2026-12-22",
+   "side": "buy",
+   "submitted_at": "2026-12-22T10:21:53+00:00",
+   "symbol": "AMAT",
    "tif": "opg"
   }
  },
@@ -235,6 +495,11 @@
   "20036883": {
    "filing_date": "2026-11-20",
    "seen_at": "2026-11-24T13:50:47+00:00",
+   "status": "parsed"
+  },
+  "20036884": {
+   "filing_date": "2026-12-18",
+   "seen_at": "2026-12-22T10:21:53+00:00",
    "status": "parsed"
   },
   "20036891": {
@@ -352,6 +617,11 @@
    "seen_at": "2026-12-17T09:57:30+00:00",
    "status": "parsed"
   },
+  "20038037": {
+   "filing_date": "2026-12-18",
+   "seen_at": "2026-12-22T10:21:53+00:00",
+   "status": "parsed"
+  },
   "20038041": {
    "filing_date": "2026-12-14",
    "seen_at": "2026-12-16T01:19:58+00:00",
@@ -415,6 +685,31 @@
   "9116437": {
    "filing_date": "2026-12-10",
    "seen_at": "2026-12-16T01:19:58+00:00",
+   "status": "scanned_paper"
+  },
+  "9116446": {
+   "filing_date": "2026-12-14",
+   "seen_at": "2026-12-22T10:21:53+00:00",
+   "status": "scanned_paper"
+  },
+  "9116447": {
+   "filing_date": "2026-12-14",
+   "seen_at": "2026-12-22T10:21:53+00:00",
+   "status": "scanned_paper"
+  },
+  "9116448": {
+   "filing_date": "2026-12-14",
+   "seen_at": "2026-12-22T10:21:53+00:00",
+   "status": "scanned_paper"
+  },
+  "9116449": {
+   "filing_date": "2026-12-14",
+   "seen_at": "2026-12-22T10:21:53+00:00",
+   "status": "scanned_paper"
+  },
+  "9116452": {
+   "filing_date": "2026-12-16",
+   "seen_at": "2026-12-22T10:21:53+00:00",
    "status": "scanned_paper"
   }
  },

@@ -24,7 +24,8 @@
    "2026-12-16",
    "2026-12-17",
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-22"
   ],
   "fund": [
    100.0,
@@ -50,7 +51,8 @@
    99.8517,
    99.8571,
    99.9107,
-   99.9442
+   99.9442,
+   99.9621
   ],
   "spy": [
    100.0,
@@ -76,10 +78,151 @@
    94.3181,
    95.2664,
    98.0923,
-   99.5416
+   99.5416,
+   100.1013
   ]
  },
  "decisions": [
+  {
+   "decision": "skipped",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "sprunget over: kursen er steget 13.2 % siden handelsdagen (grænse 10 %)",
+   "ticker": "VRT"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +6.1 % (grænse 10 %), kilde dagskurs",
+   "ticker": "QCOM"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "sprunget over: kursen er steget 10.9 % siden handelsdagen (grænse 10 %)",
+   "ticker": "NVDA"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "sprunget over: kursen er steget 20.0 % siden handelsdagen (grænse 10 %)",
+   "ticker": "GEV"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +5.2 % (grænse 10 %), kilde dagskurs",
+   "ticker": "ETN"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "sprunget over: kursen er steget 18.2 % siden handelsdagen (grænse 10 %)",
+   "ticker": "DELL"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +0.0 % (grænse 10 %), kilde dagskurs",
+   "ticker": "DECK"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "sprunget over: kursen er steget 24.3 % siden handelsdagen (grænse 10 %)",
+   "ticker": "CEG"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +9.7 % (grænse 10 %), kilde dagskurs",
+   "ticker": "CAT"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "sprunget over: kursen er steget 14.2 % siden handelsdagen (grænse 10 %)",
+   "ticker": "AVGO"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -2.7 % (grænse 10 %), kilde dagskurs",
+   "ticker": "BKNG"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +3.6 % (grænse 10 %), kilde dagskurs",
+   "ticker": "BKR"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -5.9 % (grænse 10 %), kilde dagskurs",
+   "ticker": "ADSK"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +2.5 % (grænse 10 %), kilde dagskurs",
+   "ticker": "AMAT"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -0.3 % (grænse 10 %), kilde dagskurs",
+   "ticker": "AXP"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +1.9 % (grænse 10 %), kilde dagskurs",
+   "ticker": "AEE"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +7.7 % (grænse 10 %), kilde dagskurs",
+   "ticker": "ALB"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "sprunget over: kursen er steget 20.1 % siden handelsdagen (grænse 10 %)",
+   "ticker": "AMD"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-18",
+   "member": "Dan Newhouse",
+   "reason": "sprunget over: kursen er steget 10.2 % siden handelsdagen (grænse 10 %)",
+   "ticker": "AEIS"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-18",
+   "member": "John James",
+   "reason": "sprunget over: kursen er steget 52.8 % siden handelsdagen (grænse 10 %)",
+   "ticker": "ANT"
+  },
   {
    "decision": "skipped",
    "filed": "2026-12-17",
@@ -114,218 +257,78 @@
    "member": "Grace Meng",
    "reason": "køb (submitted, whole): mål 999 USD, kurs steget +5.6 % (grænse 10 %), kilde dagskurs",
    "ticker": "GOOGL"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -13.0 % (grænse 10 %), kilde dagskurs",
-   "ticker": "YETI"
-  },
-  {
-   "decision": "skipped",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "sprunget over: kursen er steget 33.3 % siden handelsdagen (grænse 10 %)",
-   "ticker": "WDC"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -13.0 % (grænse 10 %), kilde dagskurs",
-   "ticker": "UFPI"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -9.6 % (grænse 10 %), kilde dagskurs",
-   "ticker": "DSGX"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -7.0 % (grænse 10 %), kilde dagskurs",
-   "ticker": "DSGX"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 4057 USD, kurs steget -3.1 % (grænse 10 %), kilde dagskurs",
-   "ticker": "COO"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget +5.1 % (grænse 10 %), kilde dagskurs",
-   "ticker": "TSLA"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -4.0 % (grænse 10 %), kilde dagskurs",
-   "ticker": "TTWO"
-  },
-  {
-   "decision": "skipped",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "sprunget over: kursen er steget 23.2 % siden handelsdagen (grænse 10 %)",
-   "ticker": "SKYD"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -17.4 % (grænse 10 %), kilde dagskurs",
-   "ticker": "SHAK"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -10.2 % (grænse 10 %), kilde dagskurs",
-   "ticker": "PBT"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget +9.4 % (grænse 10 %), kilde dagskurs",
-   "ticker": "OKTA"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -2.3 % (grænse 10 %), kilde dagskurs",
-   "ticker": "NVS"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget +8.7 % (grænse 10 %), kilde dagskurs",
-   "ticker": "NEO"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -5.5 % (grænse 10 %), kilde dagskurs",
-   "ticker": "NHI"
-  },
-  {
-   "decision": "skipped",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "sprunget over: kursen er steget 13.0 % siden handelsdagen (grænse 10 %)",
-   "ticker": "MOS"
-  },
-  {
-   "decision": "skipped",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "sprunget over: kursen er steget 11.1 % siden handelsdagen (grænse 10 %)",
-   "ticker": "KLAC"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "ingen brugbar referencekurs (ref_missing_no_bar_on_or_before_txn_date)",
-   "ticker": "IP"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -15.2 % (grænse 10 %), kilde dagskurs",
-   "ticker": "GIS"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-15",
-   "member": "Gilbert Cisneros",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -2.7 % (grænse 10 %), kilde dagskurs",
-   "ticker": "FDS"
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-21T13:10:08+00:00",
+ "generated_at": "2026-12-22T10:21:53+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
-  "new_signals": 0,
-  "orders_sent": 0,
+  "filings_checked": 7,
+  "message": "Kørslen er gennemført. 7 nye indberetninger, 20 nye købssignaler, 11 ordrer sendt. 5 indberetninger var ikke læsbare (scannet) og blev sprunget over. ordre cf-20038047-a221f648a0 expired: ingen handel",
+  "new_signals": 20,
+  "orders_sent": 11,
   "status": "ok",
-  "time_utc": "2026-12-21T13:10:08+00:00"
+  "time_utc": "2026-12-22T10:21:53+00:00"
  },
- "latest_equity": 99944.2,
+ "latest_equity": 99962.05,
  "positions": [
   {
-   "current_price": 452.15,
+   "current_price": 458.76,
    "entered": "2026-11-20",
    "entry_price": 493.74,
    "filed": "2026-11-18",
    "member": "Michael Rulli",
    "owner": "self",
    "planned_exit": "2027-05-20",
-   "return_pct": -8.42,
+   "return_pct": -7.08,
    "simulated": true,
    "ticker": "MSFT"
   },
   {
-   "current_price": 32.86,
+   "current_price": 32.61,
    "entered": "2026-12-17",
    "entry_price": 33.31,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": -1.35,
+   "return_pct": -2.1,
    "simulated": false,
    "ticker": "YETI"
   },
   {
-   "current_price": 210.81,
+   "current_price": 212.0,
    "entered": "2026-12-17",
    "entry_price": 201.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 4.62,
+   "return_pct": 5.21,
    "simulated": false,
    "ticker": "TTWO"
   },
   {
-   "current_price": 63.53,
+   "current_price": 63.78,
    "entered": "2026-12-17",
    "entry_price": 62.38,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 1.84,
+   "return_pct": 2.24,
    "simulated": false,
    "ticker": "EIX"
   },
   {
-   "current_price": 78.76,
+   "current_price": 79.01,
    "entered": "2026-12-17",
    "entry_price": 78.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 0.33,
+   "return_pct": 0.65,
    "simulated": false,
    "ticker": "BNS"
   }
@@ -347,8 +350,8 @@
   "name": "v1_hold6m_amount_x10"
  },
  "total_return": {
-  "excess_pct_points": 0.4,
-  "fund_pct": -0.06,
-  "spy_pct": -0.46
+  "excess_pct_points": -0.14,
+  "fund_pct": -0.04,
+  "spy_pct": 0.1
  }
 }
