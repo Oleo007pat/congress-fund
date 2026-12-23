@@ -25,7 +25,8 @@
    "2026-12-17",
    "2026-12-18",
    "2026-12-21",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-23"
   ],
   "fund": [
    100.0,
@@ -52,7 +53,8 @@
    99.8571,
    99.9107,
    99.9442,
-   99.9629
+   99.9629,
+   99.9573
   ],
   "spy": [
    100.0,
@@ -79,256 +81,257 @@
    95.2664,
    98.0923,
    99.5416,
-   100.1013
+   100.1013,
+   99.7208
   ]
  },
  "decisions": [
   {
-   "decision": "skipped",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "sprunget over: kursen er steget 13.2 % siden handelsdagen (grænse 10 %)",
-   "ticker": "VRT"
+   "decision": "taken",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -2.1 % (grænse 10 %), kilde dagskurs",
+   "ticker": "TRV"
   },
   {
    "decision": "taken",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +6.1 % (grænse 10 %), kilde dagskurs",
-   "ticker": "QCOM"
-  },
-  {
-   "decision": "skipped",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "sprunget over: kursen er steget 10.9 % siden handelsdagen (grænse 10 %)",
-   "ticker": "NVDA"
-  },
-  {
-   "decision": "skipped",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "sprunget over: kursen er steget 20.0 % siden handelsdagen (grænse 10 %)",
-   "ticker": "GEV"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -2.1 % (grænse 10 %), kilde dagskurs",
+   "ticker": "TRV"
   },
   {
    "decision": "taken",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +5.2 % (grænse 10 %), kilde dagskurs",
-   "ticker": "ETN"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -5.4 % (grænse 10 %), kilde dagskurs",
+   "ticker": "TRV"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -5.5 % (grænse 10 %), kilde dagskurs",
+   "ticker": "TRV"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "sprunget over: kursen er steget 18.2 % siden handelsdagen (grænse 10 %)",
-   "ticker": "DELL"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +0.0 % (grænse 10 %), kilde dagskurs",
-   "ticker": "DECK"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "sprunget over: kursen er steget 12.5 % siden handelsdagen (grænse 10 %)",
+   "ticker": "SPCX"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "sprunget over: kursen er steget 24.3 % siden handelsdagen (grænse 10 %)",
-   "ticker": "CEG"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +9.7 % (grænse 10 %), kilde dagskurs",
-   "ticker": "CAT"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "sprunget over: kursen er steget 18.0 % siden handelsdagen (grænse 10 %)",
+   "ticker": "SPCX"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "sprunget over: kursen er steget 14.2 % siden handelsdagen (grænse 10 %)",
-   "ticker": "AVGO"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "sprunget over: kursen er steget 18.0 % siden handelsdagen (grænse 10 %)",
+   "ticker": "SPCX"
   },
   {
    "decision": "taken",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -2.7 % (grænse 10 %), kilde dagskurs",
-   "ticker": "BKNG"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -2.3 % (grænse 10 %), kilde dagskurs",
+   "ticker": "SEIC"
   },
   {
    "decision": "taken",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +3.6 % (grænse 10 %), kilde dagskurs",
-   "ticker": "BKR"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -0.1 % (grænse 10 %), kilde dagskurs",
+   "ticker": "SEIC"
   },
   {
    "decision": "taken",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -5.9 % (grænse 10 %), kilde dagskurs",
-   "ticker": "ADSK"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +2.5 % (grænse 10 %), kilde dagskurs",
-   "ticker": "AMAT"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -0.3 % (grænse 10 %), kilde dagskurs",
-   "ticker": "AXP"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +1.9 % (grænse 10 %), kilde dagskurs",
-   "ticker": "AEE"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +7.7 % (grænse 10 %), kilde dagskurs",
-   "ticker": "ALB"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -3.9 % (grænse 10 %), kilde dagskurs",
+   "ticker": "SEIC"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "sprunget over: kursen er steget 20.1 % siden handelsdagen (grænse 10 %)",
-   "ticker": "AMD"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "sprunget over: kursen er steget 34.4 % siden handelsdagen (grænse 10 %)",
+   "ticker": "PANW"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-18",
-   "member": "Dan Newhouse",
-   "reason": "sprunget over: kursen er steget 10.2 % siden handelsdagen (grænse 10 %)",
-   "ticker": "AEIS"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "sprunget over: kursen er steget 34.4 % siden handelsdagen (grænse 10 %)",
+   "ticker": "PANW"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -2.6 % (grænse 10 %), kilde dagskurs",
+   "ticker": "MNST"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +2.4 % (grænse 10 %), kilde dagskurs",
+   "ticker": "HCA"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -3.7 % (grænse 10 %), kilde dagskurs",
+   "ticker": "KO"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -3.3 % (grænse 10 %), kilde dagskurs",
+   "ticker": "KO"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -1.5 % (grænse 10 %), kilde dagskurs",
+   "ticker": "CTAS"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +7.5 % (grænse 10 %), kilde dagskurs",
+   "ticker": "CASY"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-18",
-   "member": "John James",
-   "reason": "sprunget over: kursen er steget 52.8 % siden handelsdagen (grænse 10 %)",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "sprunget over: kursen er steget 10.1 % siden handelsdagen (grænse 10 %)",
+   "ticker": "CASY"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "sprunget over: kursen er steget 11.2 % siden handelsdagen (grænse 10 %)",
+   "ticker": "CASY"
+  },
+  {
+   "decision": "taken",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +2.3 % (grænse 10 %), kilde dagskurs",
+   "ticker": "BRK.B"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "sprunget over: kursen er steget 66.5 % siden handelsdagen (grænse 10 %)",
    "ticker": "ANT"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-17",
-   "member": "Thomas H. Kean",
-   "reason": "sprunget over: kursen er steget 13.3 % siden handelsdagen (grænse 10 %)",
-   "ticker": "TLN"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-17",
-   "member": "Thomas H. Kean",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget -6.4 % (grænse 10 %), kilde dagskurs",
-   "ticker": "MTZ"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "sprunget over: kursen er steget 50.0 % siden handelsdagen (grænse 10 %)",
+   "ticker": "ANT"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-17",
-   "member": "Thomas H. Kean",
-   "reason": "sprunget over: kursen er steget 34.4 % siden handelsdagen (grænse 10 %)",
-   "ticker": "AKAM"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "sprunget over: kursen er steget 50.0 % siden handelsdagen (grænse 10 %)",
+   "ticker": "ANT"
   },
   {
    "decision": "taken",
-   "filed": "2026-12-16",
-   "member": "Grace Meng",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget +5.6 % (grænse 10 %), kilde dagskurs",
-   "ticker": "GOOGL"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-16",
-   "member": "Grace Meng",
-   "reason": "køb (submitted, whole): mål 999 USD, kurs steget +5.6 % (grænse 10 %), kilde dagskurs",
-   "ticker": "GOOGL"
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -6.4 % (grænse 10 %), kilde dagskurs",
+   "ticker": "AXP"
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-22T12:47:19+00:00",
+ "generated_at": "2026-12-23T10:13:36+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
-  "new_signals": 0,
-  "orders_sent": 0,
+  "filings_checked": 1,
+  "message": "Kørslen er gennemført. 1 nye indberetninger, 26 nye købssignaler, 16 ordrer sendt. ordre cf-20038037-0a2d71a929 expired: ingen handel ordre cf-20038037-21522f3f97 expired: ingen handel ordre cf-20038037-31367becc2 expired: ingen handel ordre cf-20038037-3d7ffa553e expired: ingen handel ordre cf-20038037-47247bb47c expired: ingen handel ordre cf-20038037-6e44a78a4d expired: ingen handel ordre cf-20038037-7d6dca94c1 expired: ingen handel ordre cf-20038037-8f410253a2 expired: ingen handel ordre cf-20038037-b08a3d359c expired: ingen handel ordre cf-20038037-d0594e009f expired: ingen handel ordre cf-20038037-e897ef55c7 expired: ingen handel",
+  "new_signals": 26,
+  "orders_sent": 16,
   "status": "ok",
-  "time_utc": "2026-12-22T12:47:19+00:00"
+  "time_utc": "2026-12-23T10:13:36+00:00"
  },
- "latest_equity": 99962.89,
+ "latest_equity": 99957.31,
  "positions": [
   {
-   "current_price": 458.76,
+   "current_price": 458.91,
    "entered": "2026-11-20",
    "entry_price": 493.74,
    "filed": "2026-11-18",
    "member": "Michael Rulli",
    "owner": "self",
    "planned_exit": "2027-05-20",
-   "return_pct": -7.08,
+   "return_pct": -7.05,
    "simulated": true,
    "ticker": "MSFT"
   },
   {
-   "current_price": 32.61,
+   "current_price": 31.5358,
    "entered": "2026-12-17",
    "entry_price": 33.31,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": -2.1,
+   "return_pct": -5.33,
    "simulated": false,
    "ticker": "YETI"
   },
   {
-   "current_price": 210.92,
+   "current_price": 212.24,
    "entered": "2026-12-17",
    "entry_price": 201.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 4.67,
+   "return_pct": 5.33,
    "simulated": false,
    "ticker": "TTWO"
   },
   {
-   "current_price": 64.08,
+   "current_price": 64.06,
    "entered": "2026-12-17",
    "entry_price": 62.38,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 2.73,
+   "return_pct": 2.69,
    "simulated": false,
    "ticker": "EIX"
   },
   {
-   "current_price": 79.01,
+   "current_price": 79.48,
    "entered": "2026-12-17",
    "entry_price": 78.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 0.65,
+   "return_pct": 1.25,
    "simulated": false,
    "ticker": "BNS"
   }
@@ -350,8 +353,8 @@
   "name": "v1_hold6m_amount_x10"
  },
  "total_return": {
-  "excess_pct_points": -0.14,
+  "excess_pct_points": 0.24,
   "fund_pct": -0.04,
-  "spy_pct": 0.1
+  "spy_pct": -0.28
  }
 }
