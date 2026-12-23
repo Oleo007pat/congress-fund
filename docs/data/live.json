@@ -54,7 +54,7 @@
    99.9107,
    99.9442,
    99.9629,
-   99.9573
+   99.9588
   ],
   "spy": [
    100.0,
@@ -263,17 +263,17 @@
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-23T10:13:36+00:00",
+ "generated_at": "2026-12-23T12:26:30+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 1,
-  "message": "Kørslen er gennemført. 1 nye indberetninger, 26 nye købssignaler, 16 ordrer sendt. ordre cf-20038037-0a2d71a929 expired: ingen handel ordre cf-20038037-21522f3f97 expired: ingen handel ordre cf-20038037-31367becc2 expired: ingen handel ordre cf-20038037-3d7ffa553e expired: ingen handel ordre cf-20038037-47247bb47c expired: ingen handel ordre cf-20038037-6e44a78a4d expired: ingen handel ordre cf-20038037-7d6dca94c1 expired: ingen handel ordre cf-20038037-8f410253a2 expired: ingen handel ordre cf-20038037-b08a3d359c expired: ingen handel ordre cf-20038037-d0594e009f expired: ingen handel ordre cf-20038037-e897ef55c7 expired: ingen handel",
-  "new_signals": 26,
-  "orders_sent": 16,
+  "filings_checked": 0,
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
+  "new_signals": 0,
+  "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-23T10:13:36+00:00"
+  "time_utc": "2026-12-23T12:26:30+00:00"
  },
- "latest_equity": 99957.31,
+ "latest_equity": 99958.83,
  "positions": [
   {
    "current_price": 458.91,
@@ -300,14 +300,14 @@
    "ticker": "YETI"
   },
   {
-   "current_price": 212.24,
+   "current_price": 213.0,
    "entered": "2026-12-17",
    "entry_price": 201.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 5.33,
+   "return_pct": 5.71,
    "simulated": false,
    "ticker": "TTWO"
   },
