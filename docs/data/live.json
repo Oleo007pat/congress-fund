@@ -26,7 +26,8 @@
    "2026-12-18",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-24"
   ],
   "fund": [
    100.0,
@@ -54,7 +55,8 @@
    99.9107,
    99.9442,
    99.9629,
-   99.9588
+   99.9588,
+   99.9643
   ],
   "spy": [
    100.0,
@@ -82,258 +84,319 @@
    98.0923,
    99.5416,
    100.1013,
-   99.7208
+   99.7208,
+   100.5063
   ]
  },
  "decisions": [
   {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -2.1 % (grænse 10 %), kilde dagskurs",
-   "ticker": "TRV"
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Byron Donalds",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 80.56 USD, målbeløb 1.51 USD",
+   "ticker": "DXCM"
   },
   {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -2.1 % (grænse 10 %), kilde dagskurs",
-   "ticker": "TRV"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -5.4 % (grænse 10 %), kilde dagskurs",
-   "ticker": "TRV"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -5.5 % (grænse 10 %), kilde dagskurs",
-   "ticker": "TRV"
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Byron Donalds",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 80.56 USD, målbeløb 1.51 USD",
+   "ticker": "DXCM"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "sprunget over: kursen er steget 12.5 % siden handelsdagen (grænse 10 %)",
-   "ticker": "SPCX"
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 28.6 % siden handelsdagen (grænse 10 %)",
+   "ticker": "ZBRA"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "sprunget over: kursen er steget 18.0 % siden handelsdagen (grænse 10 %)",
-   "ticker": "SPCX"
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 27.5 % siden handelsdagen (grænse 10 %)",
+   "ticker": "YUM"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "sprunget over: kursen er steget 18.0 % siden handelsdagen (grænse 10 %)",
-   "ticker": "SPCX"
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 23.2 % siden handelsdagen (grænse 10 %)",
+   "ticker": "YUM"
   },
   {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -2.3 % (grænse 10 %), kilde dagskurs",
-   "ticker": "SEIC"
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 79.40 USD, målbeløb 1.51 USD",
+   "ticker": "XEL"
   },
   {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -0.1 % (grænse 10 %), kilde dagskurs",
-   "ticker": "SEIC"
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 79.40 USD, målbeløb 1.51 USD",
+   "ticker": "XEL"
   },
   {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -3.9 % (grænse 10 %), kilde dagskurs",
-   "ticker": "SEIC"
-  },
-  {
-   "decision": "skipped",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "sprunget over: kursen er steget 34.4 % siden handelsdagen (grænse 10 %)",
-   "ticker": "PANW"
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 161.46 USD, målbeløb 1.51 USD",
+   "ticker": "WING"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "sprunget over: kursen er steget 34.4 % siden handelsdagen (grænse 10 %)",
-   "ticker": "PANW"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -2.6 % (grænse 10 %), kilde dagskurs",
-   "ticker": "MNST"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +2.4 % (grænse 10 %), kilde dagskurs",
-   "ticker": "HCA"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -3.7 % (grænse 10 %), kilde dagskurs",
-   "ticker": "KO"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -3.3 % (grænse 10 %), kilde dagskurs",
-   "ticker": "KO"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -1.5 % (grænse 10 %), kilde dagskurs",
-   "ticker": "CTAS"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +7.5 % (grænse 10 %), kilde dagskurs",
-   "ticker": "CASY"
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 44.2 % siden handelsdagen (grænse 10 %)",
+   "ticker": "WAB"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "sprunget over: kursen er steget 10.1 % siden handelsdagen (grænse 10 %)",
-   "ticker": "CASY"
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 78.4 % siden handelsdagen (grænse 10 %)",
+   "ticker": "WAB"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "sprunget over: kursen er steget 11.2 % siden handelsdagen (grænse 10 %)",
-   "ticker": "CASY"
-  },
-  {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget +2.3 % (grænse 10 %), kilde dagskurs",
-   "ticker": "BRK.B"
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 68.0 % siden handelsdagen (grænse 10 %)",
+   "ticker": "WAB"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "sprunget over: kursen er steget 66.5 % siden handelsdagen (grænse 10 %)",
-   "ticker": "ANT"
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 60.7 % siden handelsdagen (grænse 10 %)",
+   "ticker": "WAB"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "sprunget over: kursen er steget 50.0 % siden handelsdagen (grænse 10 %)",
-   "ticker": "ANT"
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 43.3 % siden handelsdagen (grænse 10 %)",
+   "ticker": "WAB"
   },
   {
    "decision": "skipped",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "sprunget over: kursen er steget 50.0 % siden handelsdagen (grænse 10 %)",
-   "ticker": "ANT"
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 40.9 % siden handelsdagen (grænse 10 %)",
+   "ticker": "WAB"
   },
   {
-   "decision": "taken",
-   "filed": "2026-12-21",
-   "member": "Jared Moskowitz",
-   "reason": "køb (submitted, whole): mål 1000 USD, kurs steget -6.4 % (grænse 10 %), kilde dagskurs",
-   "ticker": "AXP"
+   "decision": "skipped",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 39.9 % siden handelsdagen (grænse 10 %)",
+   "ticker": "WAB"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 53.9 % siden handelsdagen (grænse 10 %)",
+   "ticker": "WAB"
+  },
+  {
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 362.62 USD, målbeløb 1.51 USD",
+   "ticker": "WDC"
+  },
+  {
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 362.62 USD, målbeløb 1.51 USD",
+   "ticker": "WDC"
+  },
+  {
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 362.62 USD, målbeløb 1.51 USD",
+   "ticker": "WDC"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 39.6 % siden handelsdagen (grænse 10 %)",
+   "ticker": "WDC"
+  },
+  {
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 362.62 USD, målbeløb 1.51 USD",
+   "ticker": "WDC"
+  },
+  {
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 362.62 USD, målbeløb 1.51 USD",
+   "ticker": "WDC"
+  },
+  {
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 362.62 USD, målbeløb 1.51 USD",
+   "ticker": "WDC"
+  },
+  {
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 362.62 USD, målbeløb 1.51 USD",
+   "ticker": "WDC"
+  },
+  {
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 362.62 USD, målbeløb 1.51 USD",
+   "ticker": "WDC"
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-23T12:26:30+00:00",
+ "generated_at": "2026-12-24T10:30:28+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
-  "new_signals": 0,
-  "orders_sent": 0,
+  "filings_checked": 3,
+  "message": "Kørslen er gennemført. 3 nye indberetninger, 1036 nye købssignaler, 102 ordrer sendt. ordre cf-20037985-3a489d7ebe expired: ingen handel ordre cf-20037985-59357029b2 expired: ingen handel ordre cf-20037985-65b5b160b2 expired: ingen handel ordre cf-20037985-6b307d208b expired: ingen handel ordre cf-20037985-7baa046a3f expired: ingen handel ordre cf-20037985-9225fde018 expired: ingen handel ordre cf-20037985-ac98943d81 expired: ingen handel ordre cf-20037985-adf62779a4 expired: ingen handel ordre cf-20037985-bb0f2ff0b9 expired: ingen handel ordre cf-20037985-d526b0c886 expired: ingen handel ordre cf-20037985-f97255e552 expired: ingen handel",
+  "new_signals": 1036,
+  "orders_sent": 102,
   "status": "ok",
-  "time_utc": "2026-12-23T12:26:30+00:00"
+  "time_utc": "2026-12-24T10:30:28+00:00"
  },
- "latest_equity": 99958.83,
+ "latest_equity": 99964.29,
  "positions": [
   {
-   "current_price": 458.91,
+   "current_price": 460.21,
    "entered": "2026-11-20",
    "entry_price": 493.74,
    "filed": "2026-11-18",
    "member": "Michael Rulli",
    "owner": "self",
    "planned_exit": "2027-05-20",
-   "return_pct": -7.05,
+   "return_pct": -6.79,
    "simulated": true,
    "ticker": "MSFT"
   },
   {
-   "current_price": 31.5358,
+   "current_price": 31.56,
    "entered": "2026-12-17",
    "entry_price": 33.31,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": -5.33,
+   "return_pct": -5.25,
    "simulated": false,
    "ticker": "YETI"
   },
   {
-   "current_price": 213.0,
+   "current_price": 211.46,
    "entered": "2026-12-17",
    "entry_price": 201.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 5.71,
+   "return_pct": 4.94,
    "simulated": false,
    "ticker": "TTWO"
   },
   {
-   "current_price": 64.06,
+   "current_price": 64.36,
    "entered": "2026-12-17",
    "entry_price": 62.38,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 2.69,
+   "return_pct": 3.17,
    "simulated": false,
    "ticker": "EIX"
   },
   {
-   "current_price": 79.48,
+   "current_price": 80.2,
    "entered": "2026-12-17",
    "entry_price": 78.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 1.25,
+   "return_pct": 2.17,
    "simulated": false,
    "ticker": "BNS"
+  },
+  {
+   "current_price": 383.15,
+   "entered": "2026-12-23",
+   "entry_price": 387.0,
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "owner": "dependent child",
+   "planned_exit": "2027-06-23",
+   "return_pct": -0.99,
+   "simulated": false,
+   "ticker": "TRV"
+  },
+  {
+   "current_price": 93.745,
+   "entered": "2026-12-23",
+   "entry_price": 93.58,
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "owner": "dependent child",
+   "planned_exit": "2027-06-23",
+   "return_pct": 0.18,
+   "simulated": false,
+   "ticker": "KO"
+  },
+  {
+   "current_price": 100.08,
+   "entered": "2026-12-23",
+   "entry_price": 100.97,
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "owner": "dependent child",
+   "planned_exit": "2027-06-23",
+   "return_pct": -0.88,
+   "simulated": false,
+   "ticker": "SEIC"
+  },
+  {
+   "current_price": 793.4639,
+   "entered": "2026-12-23",
+   "entry_price": 777.7,
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "owner": "dependent child",
+   "planned_exit": "2027-06-23",
+   "return_pct": 2.03,
+   "simulated": false,
+   "ticker": "CASY"
+  },
+  {
+   "current_price": 383.15,
+   "entered": "2026-12-23",
+   "entry_price": 387.0,
+   "filed": "2026-12-21",
+   "member": "Jared Moskowitz",
+   "owner": "dependent child",
+   "planned_exit": "2027-06-23",
+   "return_pct": -0.99,
+   "simulated": false,
+   "ticker": "TRV"
   }
  ],
  "schema_version": 1,
@@ -353,8 +416,8 @@
   "name": "v1_hold6m_amount_x10"
  },
  "total_return": {
-  "excess_pct_points": 0.24,
+  "excess_pct_points": -0.54,
   "fund_pct": -0.04,
-  "spy_pct": -0.28
+  "spy_pct": 0.51
  }
 }
