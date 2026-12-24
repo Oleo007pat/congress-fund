@@ -7,12 +7,12 @@
  },
  "last_run": {
   "dry_run": false,
-  "filings_checked": 3,
-  "message": "Kørslen er gennemført. 3 nye indberetninger, 1036 nye købssignaler, 102 ordrer sendt. ordre cf-20037985-3a489d7ebe expired: ingen handel ordre cf-20037985-59357029b2 expired: ingen handel ordre cf-20037985-65b5b160b2 expired: ingen handel ordre cf-20037985-6b307d208b expired: ingen handel ordre cf-20037985-7baa046a3f expired: ingen handel ordre cf-20037985-9225fde018 expired: ingen handel ordre cf-20037985-ac98943d81 expired: ingen handel ordre cf-20037985-adf62779a4 expired: ingen handel ordre cf-20037985-bb0f2ff0b9 expired: ingen handel ordre cf-20037985-d526b0c886 expired: ingen handel ordre cf-20037985-f97255e552 expired: ingen handel",
-  "new_signals": 1036,
-  "orders_sent": 102,
+  "filings_checked": 1,
+  "message": "Kørslen er gennemført. 1 nye indberetninger, 1034 nye købssignaler, 0 ordrer sendt.",
+  "new_signals": 1034,
+  "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-24T10:30:28+00:00"
+  "time_utc": "2026-12-24T12:35:25+00:00"
  },
  "lots": {
   "cf-20036855-1de811b991": {
@@ -253,6 +253,11 @@
    "client_order_id": "cf-20035402-0116d8d8e8",
    "est_cost": 873.63,
    "lot_id": "cf-20035402-0116d8d8e8",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-07-31"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "c9c53b3c-b7bc-4aff-9a42-dc3c8925b468",
@@ -279,6 +284,11 @@
    "client_order_id": "cf-20035402-03cfaa3d6b",
    "est_cost": 924.4872,
    "lot_id": "cf-20035402-03cfaa3d6b",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-07-07"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "58b5a03e-49ff-4e04-87cd-820cccf52332",
@@ -305,6 +315,11 @@
    "client_order_id": "cf-20035402-03ffd7cac1",
    "est_cost": 913.4712,
    "lot_id": "cf-20035402-03ffd7cac1",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-06-09"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "f79bbb09-7608-439e-a3dc-1584154bd928",
@@ -357,6 +372,11 @@
    "client_order_id": "cf-20035402-0d629b6631",
    "est_cost": 943.8672,
    "lot_id": "cf-20035402-0d629b6631",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-03-02"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "5b6d66b6-d0e3-4d46-ae4d-7c933c6cae9a",
@@ -383,6 +403,11 @@
    "client_order_id": "cf-20035402-0e0dffd2a1",
    "est_cost": 815.286,
    "lot_id": "cf-20035402-0e0dffd2a1",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-10-30"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "92a6f93f-34d8-4266-837a-0d5959121b92",
@@ -409,6 +434,11 @@
    "client_order_id": "cf-20035402-1855d0ccab",
    "est_cost": 968.7755999999999,
    "lot_id": "cf-20035402-1855d0ccab",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-11-19"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "5dc02141-43ff-4666-87f2-7710aef091fd",
@@ -461,6 +491,11 @@
    "client_order_id": "cf-20035402-19f7a712b6",
    "est_cost": 871.2330000000001,
    "lot_id": "cf-20035402-19f7a712b6",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-05-27"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "bbd7bdfb-4e08-4242-b259-876b1430fe58",
@@ -513,6 +548,11 @@
    "client_order_id": "cf-20035402-25dfb5010f",
    "est_cost": 913.4712,
    "lot_id": "cf-20035402-25dfb5010f",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-06-09"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "4e9be5ae-9385-4533-b0ad-8ef756c8e693",
@@ -565,6 +605,11 @@
    "client_order_id": "cf-20035402-2cb8f01c81",
    "est_cost": 598.128,
    "lot_id": "cf-20035402-2cb8f01c81",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-11-12"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "76218f09-1bb4-46e9-8a16-143b347841ed",
@@ -591,6 +636,11 @@
    "client_order_id": "cf-20035402-2e5bea353d",
    "est_cost": 739.7448,
    "lot_id": "cf-20035402-2e5bea353d",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-08-12"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "922233c3-146d-4574-b85b-29aa898c9560",
@@ -617,6 +667,11 @@
    "client_order_id": "cf-20035402-2fcc5e1f05",
    "est_cost": 929.1383999999999,
    "lot_id": "cf-20035402-2fcc5e1f05",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-06-22"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "bc159e46-da6b-487f-aa3c-33f4a3a5a33f",
@@ -643,6 +698,11 @@
    "client_order_id": "cf-20035402-2fd89e4efa",
    "est_cost": 925.4663999999999,
    "lot_id": "cf-20035402-2fd89e4efa",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-12-02"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "93ccf7a6-db42-4b0e-8a4a-b53f6ecf1519",
@@ -669,6 +729,11 @@
    "client_order_id": "cf-20035402-31c863e946",
    "est_cost": 865.0008,
    "lot_id": "cf-20035402-31c863e946",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-02-19"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "1c73bd8a-6f97-4885-a2fc-b3d55c0ce988",
@@ -721,6 +786,11 @@
    "client_order_id": "cf-20035402-387b4dd907",
    "est_cost": 873.63,
    "lot_id": "cf-20035402-387b4dd907",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-07-31"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "3f4ecb9b-9a37-43c8-9d8f-a480a093cc40",
@@ -773,6 +843,11 @@
    "client_order_id": "cf-20035402-3d86598c93",
    "est_cost": 698.5572000000001,
    "lot_id": "cf-20035402-3d86598c93",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-09-09"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "64ef2cb3-b3f8-4638-98bd-b926329dab64",
@@ -825,6 +900,11 @@
    "client_order_id": "cf-20035402-3e899e1dc0",
    "est_cost": 1004.3838000000001,
    "lot_id": "cf-20035402-3e899e1dc0",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-10-20"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "8f831847-d8ca-4e3a-9e4b-b26fdc566bba",
@@ -851,6 +931,11 @@
    "client_order_id": "cf-20035402-4858749995",
    "est_cost": 943.8672,
    "lot_id": "cf-20035402-4858749995",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-03-02"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "431ad541-b4c0-4951-aa3b-d5b3ab68e083",
@@ -877,6 +962,11 @@
    "client_order_id": "cf-20035402-4b841a4c26",
    "est_cost": 836.6448,
    "lot_id": "cf-20035402-4b841a4c26",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-01-09"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "c53b1158-f82a-440c-9972-f93bd897c391",
@@ -929,6 +1019,11 @@
    "client_order_id": "cf-20035402-4f33d6c623",
    "est_cost": 871.2330000000001,
    "lot_id": "cf-20035402-4f33d6c623",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-05-27"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "f139fd5b-3a16-4a76-8979-b87cad9b53a8",
@@ -955,6 +1050,11 @@
    "client_order_id": "cf-20035402-556a2cd05c",
    "est_cost": 873.63,
    "lot_id": "cf-20035402-556a2cd05c",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-07-31"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "4c351e3f-0798-4783-ad8e-da3b91047db3",
@@ -981,6 +1081,11 @@
    "client_order_id": "cf-20035402-55d9527b6d",
    "est_cost": 943.8672,
    "lot_id": "cf-20035402-55d9527b6d",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-03-02"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "5c796ce5-1c28-422e-bf3b-5db0b6400dfe",
@@ -1007,6 +1112,11 @@
    "client_order_id": "cf-20035402-581f8fe105",
    "est_cost": 929.1383999999999,
    "lot_id": "cf-20035402-581f8fe105",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-06-22"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "32b2bfac-4e28-446a-8cc7-b371030144ac",
@@ -1033,6 +1143,11 @@
    "client_order_id": "cf-20035402-5d281e3ca9",
    "est_cost": 929.1383999999999,
    "lot_id": "cf-20035402-5d281e3ca9",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-06-22"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "76b6536c-9418-4f8d-9c92-aec6685fd3dc",
@@ -1059,6 +1174,11 @@
    "client_order_id": "cf-20035402-6450990732",
    "est_cost": 1004.598,
    "lot_id": "cf-20035402-6450990732",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-11-12"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "7f9c80e7-bfb3-4d57-a290-7be37b620db9",
@@ -1085,6 +1205,11 @@
    "client_order_id": "cf-20035402-64cff2705c",
    "est_cost": 739.7448,
    "lot_id": "cf-20035402-64cff2705c",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-08-12"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "7ef3f5ae-92cc-44fb-baef-d748b5bbbb3e",
@@ -1111,6 +1236,11 @@
    "client_order_id": "cf-20035402-6558db9d70",
    "est_cost": 1004.292,
    "lot_id": "cf-20035402-6558db9d70",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-02-05"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "46e1c250-c4b7-48a9-904a-7e0077f26a1b",
@@ -1137,6 +1267,11 @@
    "client_order_id": "cf-20035402-6792667a5a",
    "est_cost": 873.63,
    "lot_id": "cf-20035402-6792667a5a",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-07-31"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "2fe1c574-520a-4169-99f6-150cb2d4c22b",
@@ -1241,6 +1376,11 @@
    "client_order_id": "cf-20035402-69a443dae3",
    "est_cost": 985.1772,
    "lot_id": "cf-20035402-69a443dae3",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-02-05"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "bb71315c-c9a3-4bb3-a45e-332db92d3fc1",
@@ -1293,6 +1433,11 @@
    "client_order_id": "cf-20035402-70e4ddbd1e",
    "est_cost": 1012.8396,
    "lot_id": "cf-20035402-70e4ddbd1e",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-09-04"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "157a6db4-0785-49e5-905c-3b7a78d79cff",
@@ -1397,6 +1542,11 @@
    "client_order_id": "cf-20035402-74efd62359",
    "est_cost": 929.1383999999999,
    "lot_id": "cf-20035402-74efd62359",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-06-22"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "3a328c9e-1504-4d97-89f3-dc21c31cd081",
@@ -1423,6 +1573,11 @@
    "client_order_id": "cf-20035402-7617819663",
    "est_cost": 130.4172,
    "lot_id": "cf-20035402-7617819663",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-07-14"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "13448ac6-2e28-4c31-b9b2-6524bbcd7a63",
@@ -1449,6 +1604,11 @@
    "client_order_id": "cf-20035402-797cd153bf",
    "est_cost": 924.4872,
    "lot_id": "cf-20035402-797cd153bf",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-07-07"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "90bdbcaf-2655-4716-80e3-31c616eaee76",
@@ -1475,6 +1635,11 @@
    "client_order_id": "cf-20035402-7b11c80ffe",
    "est_cost": 873.63,
    "lot_id": "cf-20035402-7b11c80ffe",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-07-31"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "1a47150a-f3ce-4076-9459-289e6064c468",
@@ -1501,6 +1666,11 @@
    "client_order_id": "cf-20035402-7bec780e13",
    "est_cost": 993.2454,
    "lot_id": "cf-20035402-7bec780e13",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-09-16"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "24a25d3b-94e8-457b-8a63-89d45d96f0ed",
@@ -1579,6 +1749,11 @@
    "client_order_id": "cf-20035402-7e37e0461a",
    "est_cost": 598.128,
    "lot_id": "cf-20035402-7e37e0461a",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-11-12"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "a520ec56-e5c0-4f24-b548-bfbb6859b544",
@@ -1605,6 +1780,11 @@
    "client_order_id": "cf-20035402-805f54a84d",
    "est_cost": 925.7724000000002,
    "lot_id": "cf-20035402-805f54a84d",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-06-30"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "3a087b11-103a-48c8-b86b-15337c1d04c8",
@@ -1631,6 +1811,11 @@
    "client_order_id": "cf-20035402-807340ab15",
    "est_cost": 926.4864000000001,
    "lot_id": "cf-20035402-807340ab15",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-06-06"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "8987f63e-f0e9-4266-ab4c-5fdf131c43bc",
@@ -1709,6 +1894,11 @@
    "client_order_id": "cf-20035402-8afa01cba3",
    "est_cost": 925.4663999999999,
    "lot_id": "cf-20035402-8afa01cba3",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-12-02"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "e4d46463-290b-46dd-ab93-a42b975cca5e",
@@ -1735,6 +1925,11 @@
    "client_order_id": "cf-20035402-8fcc1b2017",
    "est_cost": 736.2156,
    "lot_id": "cf-20035402-8fcc1b2017",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-07-21"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "d455af39-4bc6-42d6-9e6d-7b4cef1921fa",
@@ -1787,6 +1982,11 @@
    "client_order_id": "cf-20035402-964ebdf651",
    "est_cost": 871.2330000000001,
    "lot_id": "cf-20035402-964ebdf651",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-05-27"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "ea98f90c-ae22-4132-b3da-e8fe80f29081",
@@ -1839,6 +2039,11 @@
    "client_order_id": "cf-20035402-9c31d2ee03",
    "est_cost": 931.9536,
    "lot_id": "cf-20035402-9c31d2ee03",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-09-29"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "3322fe1c-6eb5-4d56-b448-fd98943a2d1e",
@@ -1969,6 +2174,11 @@
    "client_order_id": "cf-20035402-a2978c5a02",
    "est_cost": 1019.4696,
    "lot_id": "cf-20035402-a2978c5a02",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-08-07"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "b3916b70-51d8-46fd-983d-284864b79ab2",
@@ -1995,6 +2205,11 @@
    "client_order_id": "cf-20035402-a5856c67da",
    "est_cost": 943.8672,
    "lot_id": "cf-20035402-a5856c67da",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-04-02"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "a7d94c0b-db6f-458a-bfea-9b6d3603edf5",
@@ -2021,6 +2236,11 @@
    "client_order_id": "cf-20035402-a89a6957ba",
    "est_cost": 885.6252,
    "lot_id": "cf-20035402-a89a6957ba",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-09-16"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "34ff9782-f354-4f4f-90fe-827b79605685",
@@ -2047,6 +2267,11 @@
    "client_order_id": "cf-20035402-ab1dfeca6a",
    "est_cost": 873.63,
    "lot_id": "cf-20035402-ab1dfeca6a",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-04-28"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "ad3f4f83-63fb-4101-b5a3-790ca276bca0",
@@ -2073,6 +2298,11 @@
    "client_order_id": "cf-20035402-b5472f9336",
    "est_cost": 865.0008,
    "lot_id": "cf-20035402-b5472f9336",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-02-19"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "2b87a4d2-454c-4787-a242-5a8ddc1338bd",
@@ -2099,6 +2329,11 @@
    "client_order_id": "cf-20035402-b6c1543cd7",
    "est_cost": 1010.5344,
    "lot_id": "cf-20035402-b6c1543cd7",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-08-20"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "fcb63660-eda8-48a6-92fd-0b23675fdde0",
@@ -2125,6 +2360,11 @@
    "client_order_id": "cf-20035402-c49766829a",
    "est_cost": 924.4872,
    "lot_id": "cf-20035402-c49766829a",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-09-23"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "7ae50eb2-0cfa-4a15-88c2-ad1d4968e920",
@@ -2151,6 +2391,11 @@
    "client_order_id": "cf-20035402-c512bdc512",
    "est_cost": 925.7724000000002,
    "lot_id": "cf-20035402-c512bdc512",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-06-30"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "d0dcb698-3898-44c7-8d26-4da6bd929c1f",
@@ -2177,6 +2422,11 @@
    "client_order_id": "cf-20035402-c67407c0ef",
    "est_cost": 1004.292,
    "lot_id": "cf-20035402-c67407c0ef",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-02-05"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "e77de59b-c890-4ba5-9050-691e66507f94",
@@ -2203,6 +2453,11 @@
    "client_order_id": "cf-20035402-c8b5fe6066",
    "est_cost": 993.3066,
    "lot_id": "cf-20035402-c8b5fe6066",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2024-09-17"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "59a1f56e-9976-4869-8b54-c3c84f9003a5",
@@ -2229,6 +2484,11 @@
    "client_order_id": "cf-20035402-d08086314e",
    "est_cost": 968.7755999999999,
    "lot_id": "cf-20035402-d08086314e",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-11-19"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "8cc5ba40-9814-46b2-b15d-2bf50dd05a09",
@@ -2281,6 +2541,11 @@
    "client_order_id": "cf-20035402-d2bd3ef959",
    "est_cost": 836.6448,
    "lot_id": "cf-20035402-d2bd3ef959",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-01-09"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "2bd96052-5d4d-43d0-a0e7-b3b60538fa9b",
@@ -2307,6 +2572,11 @@
    "client_order_id": "cf-20035402-d42f5a56b8",
    "est_cost": 943.8672,
    "lot_id": "cf-20035402-d42f5a56b8",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-04-02"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "1aa9240e-726f-4024-8fe9-ef6e21b960ef",
@@ -2359,6 +2629,11 @@
    "client_order_id": "cf-20035402-d57d8f566a",
    "est_cost": 968.7755999999999,
    "lot_id": "cf-20035402-d57d8f566a",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-11-19"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "b3d559df-c704-4c29-9b71-5584713ac2db",
@@ -2385,6 +2660,11 @@
    "client_order_id": "cf-20035402-d9c3674465",
    "est_cost": 815.286,
    "lot_id": "cf-20035402-d9c3674465",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-10-30"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "f2abafa1-430a-412e-bfc5-ed357e74d7b6",
@@ -2411,6 +2691,11 @@
    "client_order_id": "cf-20035402-dd4ba4e914",
    "est_cost": 739.7448,
    "lot_id": "cf-20035402-dd4ba4e914",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-08-12"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "b19531fd-a66a-4e80-817c-784fc39f9b66",
@@ -2437,6 +2722,11 @@
    "client_order_id": "cf-20035402-e1a096644a",
    "est_cost": 1019.4696,
    "lot_id": "cf-20035402-e1a096644a",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-08-07"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "1611db80-56a3-42c2-b7fd-22efc2a95f6a",
@@ -2463,6 +2753,11 @@
    "client_order_id": "cf-20035402-e1c61d6827",
    "est_cost": 919.6524000000002,
    "lot_id": "cf-20035402-e1c61d6827",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-07-31"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "ffe1012f-df45-4a41-985b-da0bc4f223ac",
@@ -2541,6 +2836,11 @@
    "client_order_id": "cf-20035402-e626e3e0d6",
    "est_cost": 1004.292,
    "lot_id": "cf-20035402-e626e3e0d6",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-02-05"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "8dcb2641-b28d-44cb-8187-38c95dcac541",
@@ -2567,6 +2867,11 @@
    "client_order_id": "cf-20035402-e631ba324d",
    "est_cost": 968.7755999999999,
    "lot_id": "cf-20035402-e631ba324d",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-11-19"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "acb7e5ba-9b4b-40af-badd-f12f729fddfc",
@@ -2593,6 +2898,11 @@
    "client_order_id": "cf-20035402-e908fd288d",
    "est_cost": 880.974,
    "lot_id": "cf-20035402-e908fd288d",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-11-25"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "78fd4cb7-4873-4fe4-b7ad-376b9a508751",
@@ -2619,6 +2929,11 @@
    "client_order_id": "cf-20035402-e96a6e43d9",
    "est_cost": 980.322,
    "lot_id": "cf-20035402-e96a6e43d9",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-09-17"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "a41d3a15-fc58-4822-bb04-2d5e9503ccab",
@@ -2645,6 +2960,11 @@
    "client_order_id": "cf-20035402-ed5ee9d3c7",
    "est_cost": 885.6252,
    "lot_id": "cf-20035402-ed5ee9d3c7",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-09-16"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "fa036c86-2231-415a-a24b-7814fedc7ef1",
@@ -2671,6 +2991,11 @@
    "client_order_id": "cf-20035402-edc8eb93ba",
    "est_cost": 880.974,
    "lot_id": "cf-20035402-edc8eb93ba",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-08-12"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "b29bf9fb-aa2b-48b6-b61a-69d9f6b87610",
@@ -2723,6 +3048,11 @@
    "client_order_id": "cf-20035402-f021b65873",
    "est_cost": 913.4712,
    "lot_id": "cf-20035402-f021b65873",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-06-09"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "b6c7626d-e171-4a78-9e01-a7583c28c24e",
@@ -2775,6 +3105,11 @@
    "client_order_id": "cf-20035402-f52428ce1f",
    "est_cost": 1004.598,
    "lot_id": "cf-20035402-f52428ce1f",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2025-11-12"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "6e198e18-442e-48f5-9c31-bea180205cb8",
@@ -2853,6 +3188,11 @@
    "client_order_id": "cf-20035402-fc9ea73053",
    "est_cost": 598.128,
    "lot_id": "cf-20035402-fc9ea73053",
+   "member_sale": {
+    "doc_id": "20035402",
+    "filing_date": "2026-12-22",
+    "txn_date": "2026-11-12"
+   },
    "mode": "whole",
    "notional": null,
    "order_id": "a7c5dd63-9357-43b3-9478-15cd11a70329",
@@ -2916,6 +3256,11 @@
   "20035340": {
    "filing_date": "2026-12-01",
    "seen_at": "2026-12-03T02:28:46+00:00",
+   "status": "parsed"
+  },
+  "20035402": {
+   "filing_date": "2026-12-22",
+   "seen_at": "2026-12-24T12:35:25+00:00",
    "status": "parsed"
   },
   "20035601": {

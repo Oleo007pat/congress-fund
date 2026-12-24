@@ -56,7 +56,7 @@
    99.9442,
    99.9629,
    99.9588,
-   99.9643
+   99.9621
   ],
   "spy": [
    100.0,
@@ -89,20 +89,6 @@
   ]
  },
  "decisions": [
-  {
-   "decision": "ignored",
-   "filed": "2026-12-22",
-   "member": "Byron Donalds",
-   "reason": "for dyrt for hele aktier: 1 aktie koster 80.56 USD, målbeløb 1.51 USD",
-   "ticker": "DXCM"
-  },
-  {
-   "decision": "ignored",
-   "filed": "2026-12-22",
-   "member": "Byron Donalds",
-   "reason": "for dyrt for hele aktier: 1 aktie koster 80.56 USD, målbeløb 1.51 USD",
-   "ticker": "DXCM"
-  },
   {
    "decision": "skipped",
    "filed": "2026-12-22",
@@ -263,20 +249,34 @@
    "member": "Lucia Kay Ms McBath",
    "reason": "for dyrt for hele aktier: 1 aktie koster 362.62 USD, målbeløb 1.51 USD",
    "ticker": "WDC"
+  },
+  {
+   "decision": "skipped",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "sprunget over: kursen er steget 730.0 % siden handelsdagen (grænse 10 %)",
+   "ticker": "WDC"
+  },
+  {
+   "decision": "ignored",
+   "filed": "2026-12-22",
+   "member": "Lucia Kay Ms McBath",
+   "reason": "for dyrt for hele aktier: 1 aktie koster 362.62 USD, målbeløb 1.51 USD",
+   "ticker": "WDC"
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-24T10:30:28+00:00",
+ "generated_at": "2026-12-24T12:35:25+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 3,
-  "message": "Kørslen er gennemført. 3 nye indberetninger, 1036 nye købssignaler, 102 ordrer sendt. ordre cf-20037985-3a489d7ebe expired: ingen handel ordre cf-20037985-59357029b2 expired: ingen handel ordre cf-20037985-65b5b160b2 expired: ingen handel ordre cf-20037985-6b307d208b expired: ingen handel ordre cf-20037985-7baa046a3f expired: ingen handel ordre cf-20037985-9225fde018 expired: ingen handel ordre cf-20037985-ac98943d81 expired: ingen handel ordre cf-20037985-adf62779a4 expired: ingen handel ordre cf-20037985-bb0f2ff0b9 expired: ingen handel ordre cf-20037985-d526b0c886 expired: ingen handel ordre cf-20037985-f97255e552 expired: ingen handel",
-  "new_signals": 1036,
-  "orders_sent": 102,
+  "filings_checked": 1,
+  "message": "Kørslen er gennemført. 1 nye indberetninger, 1034 nye købssignaler, 0 ordrer sendt.",
+  "new_signals": 1034,
+  "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-24T10:30:28+00:00"
+  "time_utc": "2026-12-24T12:35:25+00:00"
  },
- "latest_equity": 99964.29,
+ "latest_equity": 99962.07,
  "positions": [
   {
    "current_price": 460.21,
@@ -303,14 +303,14 @@
    "ticker": "YETI"
   },
   {
-   "current_price": 211.46,
+   "current_price": 212.0,
    "entered": "2026-12-17",
    "entry_price": 201.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 4.94,
+   "return_pct": 5.21,
    "simulated": false,
    "ticker": "TTWO"
   },
@@ -351,14 +351,14 @@
    "ticker": "TRV"
   },
   {
-   "current_price": 93.745,
+   "current_price": 93.76,
    "entered": "2026-12-23",
    "entry_price": 93.58,
    "filed": "2026-12-21",
    "member": "Jared Moskowitz",
    "owner": "dependent child",
    "planned_exit": "2027-06-23",
-   "return_pct": 0.18,
+   "return_pct": 0.19,
    "simulated": false,
    "ticker": "KO"
   },
@@ -375,14 +375,14 @@
    "ticker": "SEIC"
   },
   {
-   "current_price": 793.4639,
+   "current_price": 790.01,
    "entered": "2026-12-23",
    "entry_price": 777.7,
    "filed": "2026-12-21",
    "member": "Jared Moskowitz",
    "owner": "dependent child",
    "planned_exit": "2027-06-23",
-   "return_pct": 2.03,
+   "return_pct": 1.58,
    "simulated": false,
    "ticker": "CASY"
   },
