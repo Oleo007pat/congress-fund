@@ -8,11 +8,11 @@
  "last_run": {
   "dry_run": false,
   "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. Nye indberetninger afventer: for sent til market-on-open (lukket for opg-ordrer lige før åbning).",
   "new_signals": 0,
   "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-28T11:40:31+00:00"
+  "time_utc": "2026-12-28T14:29:59+00:00"
  },
  "lots": {
   "cf-20035402-03ffd7cac1": {
