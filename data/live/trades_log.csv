@@ -7896,3 +7896,7 @@ ts_utc,kind,doc_id,member,owner,ticker,symbol,filing_date,txn_date,trade_type,am
 2026-12-25T10:41:09+00:00,fill,20035402,Lucia Kay Ms McBath,,,CAT,,,,,,,ordre expired,,,,,buy,,,,cf-20035402-fc9ea73053,a7c5dd63-9357-43b3-9478-15cd11a70329,expired,0,,,0,0
 2026-12-25T10:41:09+00:00,fill,20035402,Lucia Kay Ms McBath,,,BA,,,,,,,ordre expired,,,,,buy,,,,cf-20035402-fec5ef5563,ca75f94c-c85b-4d24-a6e2-5e03bc372655,expired,0,,,0,0
 2026-12-25T10:41:09+00:00,signal,20038106,Dwight Evans,self,NVDA,,2026-12-23,2026-12-11,sell,1001,15000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-30T10:51:15+00:00,signal,20038077,Suzan K. DelBene,joint,,,2026-12-28,2026-12-14,sell,250001,500000.0,ignored,salg registreret (bruges kun til member_sells-exit),,,,,,,,,,,,,,,0,0
+2026-12-30T10:51:15+00:00,signal,20038077,Suzan K. DelBene,joint,,,2026-12-28,2026-12-14,buy,250001,500000.0,ignored,ingen ticker,,,,,,,,,,,,,,,0,0
+2026-12-30T10:51:15+00:00,signal,20038113,David J. Taylor,self,MPC,MPC,2026-12-28,2026-12-21,buy,1001,15000.0,taken,"køb (submitted, whole): mål 999 USD, kurs steget +3.9 % (grænse 10 %), kilde dagskurs",362.5,2026-12-21,376.57,3.88,,,,,,,,,,,1,0
+2026-12-30T10:51:15+00:00,order,20038113,David J. Taylor,,MPC,MPC,,,,,,,submitted,,,,,buy,opg,,2,cf-20038113-e0a005fa3e,efaa0736-9a6b-41af-8d98-5db4b7475855,pending_new,,,,0,0
