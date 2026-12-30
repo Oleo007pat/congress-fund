@@ -64,7 +64,7 @@
    99.9742,
    99.8515,
    99.9216,
-   99.8644
+   99.9113
   ],
   "spy": [
    100.0,
@@ -278,17 +278,17 @@
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2026-12-30T10:51:15+00:00",
+ "generated_at": "2026-12-30T12:56:17+00:00",
  "last_run": {
   "dry_run": false,
-  "filings_checked": 2,
-  "message": "Kørslen er gennemført. 2 nye indberetninger, 1 nye købssignaler, 1 ordrer sendt.",
-  "new_signals": 1,
-  "orders_sent": 1,
+  "filings_checked": 0,
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
+  "new_signals": 0,
+  "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-30T10:51:15+00:00"
+  "time_utc": "2026-12-30T12:56:17+00:00"
  },
- "latest_equity": 99864.36,
+ "latest_equity": 99911.27,
  "positions": [
   {
    "current_price": 461.84,
@@ -315,14 +315,14 @@
    "ticker": "YETI"
   },
   {
-   "current_price": 208.31,
+   "current_price": 208.488,
    "entered": "2026-12-17",
    "entry_price": 201.5,
    "filed": "2026-12-15",
    "member": "Gilbert Cisneros",
    "owner": "self",
    "planned_exit": "2027-06-17",
-   "return_pct": 3.38,
+   "return_pct": 3.47,
    "simulated": false,
    "ticker": "TTWO"
   },
@@ -363,14 +363,14 @@
    "ticker": "TRV"
   },
   {
-   "current_price": 94.39,
+   "current_price": 94.24,
    "entered": "2026-12-23",
    "entry_price": 93.58,
    "filed": "2026-12-21",
    "member": "Jared Moskowitz",
    "owner": "dependent child",
    "planned_exit": "2027-06-23",
-   "return_pct": 0.87,
+   "return_pct": 0.71,
    "simulated": false,
    "ticker": "KO"
   },
@@ -387,14 +387,14 @@
    "ticker": "SEIC"
   },
   {
-   "current_price": 777.71,
+   "current_price": 777.8,
    "entered": "2026-12-23",
    "entry_price": 777.7,
    "filed": "2026-12-21",
    "member": "Jared Moskowitz",
    "owner": "dependent child",
    "planned_exit": "2027-06-23",
-   "return_pct": 0.0,
+   "return_pct": 0.01,
    "simulated": false,
    "ticker": "CASY"
   },
@@ -411,14 +411,14 @@
    "ticker": "TRV"
   },
   {
-   "current_price": 231.6,
+   "current_price": 230.71,
    "entered": "2026-12-24",
    "entry_price": 226.9,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": 2.07,
+   "return_pct": 1.68,
    "simulated": false,
    "ticker": "ACN"
   },
@@ -435,7 +435,7 @@
    "ticker": "CBT"
   },
   {
-   "current_price": 169.51,
+   "current_price": 169.5,
    "entered": "2026-12-24",
    "entry_price": 171.95,
    "filed": "2026-12-22",
@@ -459,62 +459,62 @@
    "ticker": "ADI"
   },
   {
-   "current_price": 479.66,
+   "current_price": 482.5,
    "entered": "2026-12-24",
    "entry_price": 486.18,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -1.34,
+   "return_pct": -0.76,
    "simulated": false,
    "ticker": "AMD"
   },
   {
-   "current_price": 47.16,
+   "current_price": 47.19,
    "entered": "2026-12-24",
    "entry_price": 47.12,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": 0.08,
+   "return_pct": 0.15,
    "simulated": false,
    "ticker": "BAC"
   },
   {
-   "current_price": 169.51,
+   "current_price": 169.5,
    "entered": "2026-12-24",
    "entry_price": 171.5,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -1.16,
+   "return_pct": -1.17,
    "simulated": false,
    "ticker": "COF"
   },
   {
-   "current_price": 46.79,
+   "current_price": 47.0,
    "entered": "2026-12-24",
    "entry_price": 47.15,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -0.76,
+   "return_pct": -0.32,
    "simulated": false,
    "ticker": "BLDR"
   },
   {
-   "current_price": 160.6,
+   "current_price": 161.0871,
    "entered": "2026-12-24",
    "entry_price": 162.1,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -0.93,
+   "return_pct": -0.62,
    "simulated": false,
    "ticker": "BA"
   },
@@ -531,50 +531,50 @@
    "ticker": "AS"
   },
   {
-   "current_price": 66.87,
+   "current_price": 67.2,
    "entered": "2026-12-24",
    "entry_price": 69.66,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -4.01,
+   "return_pct": -3.53,
    "simulated": false,
    "ticker": "AFRM"
   },
   {
-   "current_price": 493.77,
+   "current_price": 494.0,
    "entered": "2026-12-24",
    "entry_price": 500.38,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -1.32,
+   "return_pct": -1.28,
    "simulated": false,
    "ticker": "APP"
   },
   {
-   "current_price": 108.01,
+   "current_price": 109.22,
    "entered": "2026-12-24",
    "entry_price": 107.14,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": 0.81,
+   "return_pct": 1.94,
    "simulated": false,
    "ticker": "ABT"
   },
   {
-   "current_price": 229.63,
+   "current_price": 231.51,
    "entered": "2026-12-24",
    "entry_price": 227.77,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "self",
    "planned_exit": "2027-06-24",
-   "return_pct": 0.82,
+   "return_pct": 1.64,
    "simulated": false,
    "ticker": "CLS"
   },
@@ -591,50 +591,50 @@
    "ticker": "CNC"
   },
   {
-   "current_price": 299.3,
+   "current_price": 301.05,
    "entered": "2026-12-24",
    "entry_price": 300.49,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -0.4,
+   "return_pct": 0.19,
    "simulated": false,
    "ticker": "AMAT"
   },
   {
-   "current_price": 115.0087,
+   "current_price": 115.35,
    "entered": "2026-12-24",
    "entry_price": 114.85,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "self",
    "planned_exit": "2027-06-24",
-   "return_pct": 0.14,
+   "return_pct": 0.44,
    "simulated": false,
    "ticker": "BX"
   },
   {
-   "current_price": 149.99,
+   "current_price": 149.5069,
    "entered": "2026-12-24",
    "entry_price": 152.9,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -1.9,
+   "return_pct": -2.22,
    "simulated": false,
    "ticker": "BKNG"
   },
   {
-   "current_price": 479.66,
+   "current_price": 482.5,
    "entered": "2026-12-24",
    "entry_price": 484.23,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -0.94,
+   "return_pct": -0.36,
    "simulated": false,
    "ticker": "AMD"
   },
@@ -651,38 +651,38 @@
    "ticker": "APO"
   },
   {
-   "current_price": 280.55,
+   "current_price": 281.9852,
    "entered": "2026-12-24",
    "entry_price": 287.74,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -2.5,
+   "return_pct": -2.0,
    "simulated": false,
    "ticker": "GOOG"
   },
   {
-   "current_price": 299.3,
+   "current_price": 301.05,
    "entered": "2026-12-24",
    "entry_price": 301.0,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -0.56,
+   "return_pct": 0.02,
    "simulated": false,
    "ticker": "AMAT"
   },
   {
-   "current_price": 305.5,
+   "current_price": 306.1,
    "entered": "2026-12-24",
    "entry_price": 304.49,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "self",
    "planned_exit": "2027-06-24",
-   "return_pct": 0.33,
+   "return_pct": 0.53,
    "simulated": false,
    "ticker": "AXP"
   },
@@ -735,26 +735,26 @@
    "ticker": "ADI"
   },
   {
-   "current_price": 160.6,
+   "current_price": 161.0871,
    "entered": "2026-12-24",
    "entry_price": 162.25,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -1.02,
+   "return_pct": -0.72,
    "simulated": false,
    "ticker": "BA"
   },
   {
-   "current_price": 160.6,
+   "current_price": 161.0871,
    "entered": "2026-12-24",
    "entry_price": 162.25,
    "filed": "2026-12-22",
    "member": "Lucia Kay Ms McBath",
    "owner": "spouse",
    "planned_exit": "2027-06-24",
-   "return_pct": -1.02,
+   "return_pct": -0.72,
    "simulated": false,
    "ticker": "BA"
   }
@@ -776,8 +776,8 @@
   "name": "v1_hold6m_amount_x10"
  },
  "total_return": {
-  "excess_pct_points": -0.89,
-  "fund_pct": -0.14,
+  "excess_pct_points": -0.85,
+  "fund_pct": -0.09,
   "spy_pct": 0.76
  }
 }

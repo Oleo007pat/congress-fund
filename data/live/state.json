@@ -7,12 +7,12 @@
  },
  "last_run": {
   "dry_run": false,
-  "filings_checked": 2,
-  "message": "Kørslen er gennemført. 2 nye indberetninger, 1 nye købssignaler, 1 ordrer sendt.",
-  "new_signals": 1,
-  "orders_sent": 1,
+  "filings_checked": 0,
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
+  "new_signals": 0,
+  "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-30T10:51:15+00:00"
+  "time_utc": "2026-12-30T12:56:17+00:00"
  },
  "lots": {
   "cf-20035402-03ffd7cac1": {
