@@ -8,11 +8,11 @@
  "last_run": {
   "dry_run": false,
   "filings_checked": 0,
-  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt.",
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. ordre cf-20038113-e0a005fa3e expired: ingen handel",
   "new_signals": 0,
   "orders_sent": 0,
   "status": "ok",
-  "time_utc": "2026-12-30T12:56:17+00:00"
+  "time_utc": "2026-12-31T11:06:30+00:00"
  },
  "lots": {
   "cf-20035402-03ffd7cac1": {
@@ -999,34 +999,7 @@
    "txn_date": "2026-12-01"
   }
  },
- "pending_orders": {
-  "cf-20038113-e0a005fa3e": {
-   "client_order_id": "cf-20038113-e0a005fa3e",
-   "est_cost": 768.2028,
-   "lot_id": "cf-20038113-e0a005fa3e",
-   "mode": "whole",
-   "notional": null,
-   "order_id": "efaa0736-9a6b-41af-8d98-5db4b7475855",
-   "qty": "2",
-   "seed": {
-    "amount_mid": 8000.5,
-    "doc_id": "20038113",
-    "exit_rule": "hold_6m",
-    "filing_date": "2026-12-28",
-    "member": "David J. Taylor",
-    "member_canon": "David J. Taylor",
-    "owner": "self",
-    "raw_ticker": "MPC",
-    "symbol": "MPC",
-    "txn_date": "2026-12-21"
-   },
-   "session": "2026-12-30",
-   "side": "buy",
-   "submitted_at": "2026-12-30T10:51:15+00:00",
-   "symbol": "MPC",
-   "tif": "opg"
-  }
- },
+ "pending_orders": {},
  "seen_doc_ids": {
   "20021826": {
    "filing_date": "2026-12-16",
