@@ -284,7 +284,7 @@
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2027-01-01T11:13:39+00:00",
+ "generated_at": "2027-01-01T13:45:41+00:00",
  "last_run": {
   "dry_run": false,
   "filings_checked": 0,
@@ -292,7 +292,7 @@
   "new_signals": 0,
   "orders_sent": 0,
   "status": "house_unreachable",
-  "time_utc": "2027-01-01T11:13:39+00:00"
+  "time_utc": "2027-01-01T13:45:41+00:00"
  },
  "latest_equity": 99396.48,
  "positions": [
