@@ -284,15 +284,15 @@
   }
  ],
  "disclaimer": "Papirfond med fiktive penge. Ikke investeringsrådgivning.",
- "generated_at": "2027-01-01T13:45:41+00:00",
+ "generated_at": "2027-01-01T20:10:00+00:00",
  "last_run": {
   "dry_run": false,
   "filings_checked": 0,
-  "message": "House Clerk kunne ikke nås; ingen handler i dag. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. house.gov kunne ikke nås for 2027-indekset: 404",
+  "message": "Kørslen er gennemført. 0 nye indberetninger, 0 nye købssignaler, 0 ordrer sendt. Nye indberetninger afventer: for tidligt til market-on-open: Alpaca modtager opg-ordrer fra kl. 19:00 til 09:28 ET (kl. 15:10 ET nu).",
   "new_signals": 0,
   "orders_sent": 0,
-  "status": "house_unreachable",
-  "time_utc": "2027-01-01T13:45:41+00:00"
+  "status": "ok",
+  "time_utc": "2027-01-01T20:10:00+00:00"
  },
  "latest_equity": 99396.48,
  "positions": [
