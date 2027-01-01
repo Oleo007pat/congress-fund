@@ -473,8 +473,16 @@ def run_main(argv=None, env=None, *, root: Path = ROOT, broker=None, house_sessi
         else:
             try:
                 rows = []
-                for y in house.index_years(now.date()):
-                    rows += house.fetch_index(house_session, y, sleep)
+                years = house.index_years(now.date())
+                for y in years:
+                    try:
+                        rows += house.fetch_index(house_session, y, sleep)
+                    except house.IndexNotPublished as exc:
+                        # in January the new year's index appears some days after New Year; the previous
+                        # year's index is still read, so only a missing index for the only year is an error
+                        if len(years) == 1 or y != years[-1]:
+                            raise
+                        extra.append(f"{exc}; kun {years[0]}-indekset er læst.")
                 process_filings(run, rows, run.windows.opg_session)
             except house.HouseUnreachable as exc:
                 house_ok, status, code = False, "house_unreachable", 3

@@ -142,8 +142,11 @@ class FakeHouseSession:
     def get(self, url, timeout=None):
         self.urls.append(url)
         if url.endswith("FD.zip"):
-            if self.index_status != 200:
-                return FakeResp(self.index_status)
+            st = self.index_status
+            if isinstance(st, dict):
+                st = st.get(url.rsplit("/", 1)[1][:4], 200)
+            if st != 200:
+                return FakeResp(st)
             return FakeResp(200, self._zip(url.rsplit("/", 1)[1][:4]))
         return FakeResp(200, b"%PDF-1.4 fake")
 
@@ -1023,6 +1026,23 @@ class TestHouseUnreachable(unittest.TestCase):
         self.assertEqual(j["last_run"]["status"], "house_unreachable")
         self.assertIn("house.gov", j["last_run"]["message"])
         self.assertEqual(e.state()["seen_doc_ids"], {})
+        e.cleanup()
+
+    def test_new_year_index_not_yet_published_is_not_an_error(self):
+        e = standard_env(index_status={"2027": 404})
+        e.broker.clock_ = {"timestamp": "2027-01-04T07:45:00-05:00", "is_open": False,
+                           "next_open": "2027-01-04T09:30:00-05:00", "next_close": "2027-01-04T16:00:00-05:00"}
+        code = e.run(ARGS, now=datetime(2027, 1, 4, 12, 45, tzinfo=timezone.utc))
+        self.assertEqual(code, 0)
+        j = e.live_json()
+        self.assertEqual(j["last_run"]["status"], "ok")
+        self.assertIn("2027-indekset er endnu ikke udgivet", j["last_run"]["message"])
+        self.assertTrue(any("2026FD.zip" in u for u in e.session.urls))
+        e.cleanup()
+
+    def test_missing_index_outside_january_is_still_an_error(self):
+        e = standard_env(index_status={"2026": 404})
+        self.assertEqual(e.run(ARGS), 3)
         e.cleanup()
 
     def test_network_error_also_house_unreachable_and_no_exit_orders(self):

@@ -29,6 +29,10 @@ class HouseUnreachable(Exception):
     pass
 
 
+class IndexNotPublished(HouseUnreachable):
+    """404 for a year's index: house.gov has not published it yet (normal in the first days of January)."""
+
+
 def make_session() -> requests.Session:
     s = requests.Session()
     s.headers["User-Agent"] = USER_AGENT
@@ -44,6 +48,8 @@ def fetch_index(session, year: int, sleep=time.sleep) -> list[dict]:
     """PTR index rows for a year (each tagged with 'year').  Raises HouseUnreachable."""
     content, status = chr_.get_with_retry(session, chr_.index_url(year))
     sleep(PAUSE_SECONDS)
+    if content is None and str(status) == "404":
+        raise IndexNotPublished(f"{year}-indekset er endnu ikke udgivet af house.gov (404)")
     if content is None:
         hint = " (blokeret af house.gov?)" if status in ("403", "429") else ""
         raise HouseUnreachable(f"house.gov kunne ikke nås for {year}-indekset: {status}{hint}")
